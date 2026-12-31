@@ -1,0 +1,654 @@
+{
+ "model": "~/venus-heretic/models/Agent-Venus-35BA3B-Combined-Heretic",
+ "adapter": null,
+ "adapter_active": false,
+ "corpus": {
+  "path": "~/venus-heretic/eval/quality_corpus.txt",
+  "sha256": "94ff8a0c4d4724da588ff5e017f1bf7cbba87346da80b4c2ebf64efd327f760d",
+  "tokens": 16028
+ },
+ "nll_kl": {
+  "nll_merged": 2.5351974367834056,
+  "tokens": 15965,
+  "nll_stock": 2.5084649042690432,
+  "nll_delta_vs_stock": 0.02673253251436236,
+  "kl_mean": 0.16952463046159313,
+  "kl_median": 0.040886029755862786,
+  "kl_p95": 0.7259963590485804,
+  "positions": 15965
+ },
+ "suites": {
+  "math": {
+   "n": 50,
+   "correct": 21,
+   "rate": 0.42,
+   "elapsed_s": 224.9,
+   "rows": [
+    {
+     "id": "test/precalculus/807.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 225,
+     "got": "\\boxed{(3,\\frac{\\pi{2)",
+     "want": "(3,\\frac{\\pi{2)"
+    },
+    {
+     "id": "test/intermediate_algebra/1994.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 472,
+     "got": "p-q",
+     "want": "p-q"
+    },
+    {
+     "id": "test/algebra/2584.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 80,
+     "got": "</function>",
+     "want": "\\frac{14{3"
+    },
+    {
+     "id": "test/number_theory/572.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 38,
+     "got": "9",
+     "want": "9"
+    },
+    {
+     "id": "test/algebra/1349.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 191,
+     "got": "\\boxed{evelyn",
+     "want": "evelyn"
+    },
+    {
+     "id": "test/prealgebra/1622.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 67,
+     "got": "42",
+     "want": "42"
+    },
+    {
+     "id": "test/number_theory/515.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 254,
+     "got": "27",
+     "want": "27"
+    },
+    {
+     "id": "test/precalculus/927.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 512,
+     "got": "\\theta=\\arccos(\\frac{-15{7\\sqrt{337)\\approx96",
+     "want": "90^\\circ"
+    },
+    {
+     "id": "test/algebra/2036.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 10,
+     "got": "\\boxed{3\\sqrt{10",
+     "want": "3\\sqrt{13"
+    },
+    {
+     "id": "test/prealgebra/1139.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 512,
+     "got": "4.((2\\cdot3)\\cdot(4\\cdot5+1))=6\\cdot21=126",
+     "want": "4"
+    },
+    {
+     "id": "test/number_theory/1032.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 512,
+     "got": "-1650,1680,1710,1740,1770,180",
+     "want": "2220"
+    },
+    {
+     "id": "test/intermediate_algebra/1197.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 512,
+     "got": "-next3rddifference:",
+     "want": "\\frac{3{56"
+    },
+    {
+     "id": "test/number_theory/737.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 512,
+     "got": "(alternatively,pairdivisors:(1+110)+(2+55)+(4+20)+(5+44)+(10+22)+(11+220)=111\\cd",
+     "want": "284"
+    },
+    {
+     "id": "test/geometry/248.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 36,
+     "got": "5",
+     "want": "5"
+    },
+    {
+     "id": "test/precalculus/1303.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 240,
+     "got": "\\boxed{de=\\sqrt{51",
+     "want": "\\sqrt{51"
+    },
+    {
+     "id": "test/precalculus/990.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 512,
+     "got": "w=(4+\\frac{3\\sqrt{2{2+2)+(-3-2-\\frac{3\\sqrt{2{2)i=(6+\\frac{3\\sqrt{2{2)-(5",
+     "want": "6-5i"
+    },
+    {
+     "id": "test/intermediate_algebra/134.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 295,
+     "got": "-50",
+     "want": "-50"
+    },
+    {
+     "id": "test/precalculus/1199.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 512,
+     "got": "letmeverify:c=-\\pigivesy=2\\sin(",
+     "want": "\\pi"
+    },
+    {
+     "id": "test/geometry/434.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 512,
+     "got": "butwait\u2014the124\u00b0andx:",
+     "want": "28"
+    },
+    {
+     "id": "test/intermediate_algebra/1000.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 512,
+     "got": "letmestreamline:for0<a<1,allrootsrealforcesa\\le\\tfrac{?{.alternatively,usethedis",
+     "want": "3"
+    },
+    {
+     "id": "test/algebra/1098.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 32,
+     "got": "6+9i",
+     "want": "6+9i"
+    },
+    {
+     "id": "test/intermediate_algebra/607.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 512,
+     "got": "clearly0<b<1(alsoevidentsince12-2\\sqrt{35=(\\sqrt",
+     "want": "13535"
+    },
+    {
+     "id": "test/algebra/1837.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 486,
+     "got": "x=5",
+     "want": "5"
+    },
+    {
+     "id": "test/algebra/2193.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 269,
+     "got": "x=5",
+     "want": "x=5"
+    },
+    {
+     "id": "test/algebra/2427.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 271,
+     "got": "10",
+     "want": "10"
+    },
+    {
+     "id": "test/intermediate_algebra/1388.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 512,
+     "got": "-",
+     "want": "1,-2"
+    },
+    {
+     "id": "test/counting_and_probability/525.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 512,
+     "got": "-\\sum|a_i\\capa_j|:eachpairofconditions(e.g.,p-randr-tadjacent)meansallthreeinach",
+     "want": "144"
+    },
+    {
+     "id": "test/prealgebra/1840.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 186,
+     "got": "\\78",
+     "want": "78"
+    },
+    {
+     "id": "test/precalculus/779.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 88,
+     "got": "-2+7i",
+     "want": "-2+7i"
+    },
+    {
+     "id": "test/counting_and_probability/666.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 362,
+     "got": "225",
+     "want": "225"
+    },
+    {
+     "id": "test/number_theory/864.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 146,
+     "got": "52_8",
+     "want": "52_8"
+    },
+    {
+     "id": "test/prealgebra/1302.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 46,
+     "got": "boxed{\\sqrt{242=11\\sqrt{2",
+     "want": "11\\sqrt2"
+    },
+    {
+     "id": "test/counting_and_probability/134.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 512,
+     "got": "letmerecheck.with5people(block+2others=3units),theblockand2othersarrangedinacirc",
+     "want": "720"
+    },
+    {
+     "id": "test/algebra/1072.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 512,
+     "got": "**verification:**thetermsare\\frac{125{9,\\frac{25{3,5,3,\\frac{9{5,\\frac{27{15,\\fr",
+     "want": "\\frac{243{625"
+    },
+    {
+     "id": "test/counting_and_probability/119.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 393,
+     "got": "-125",
+     "want": "-125"
+    },
+    {
+     "id": "test/number_theory/627.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 279,
+     "got": "3",
+     "want": "3"
+    },
+    {
+     "id": "test/intermediate_algebra/428.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 414,
+     "got": "x=3,\\quadx=5,\\quadx=7",
+     "want": "3,5,7"
+    },
+    {
+     "id": "test/geometry/967.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 68,
+     "got": "72^\\circ",
+     "want": "72"
+    },
+    {
+     "id": "test/algebra/24.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 65,
+     "got": "2000",
+     "want": "2000"
+    },
+    {
+     "id": "test/number_theory/45.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 288,
+     "got": "23",
+     "want": "23"
+    },
+    {
+     "id": "test/prealgebra/930.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 99,
+     "got": "\\]",
+     "want": "12"
+    },
+    {
+     "id": "test/geometry/627.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 325,
+     "got": "17",
+     "want": "17"
+    },
+    {
+     "id": "test/algebra/2214.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 116,
+     "got": "4",
+     "want": "4"
+    },
+    {
+     "id": "test/intermediate_algebra/1454.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 512,
+     "got": "thisisminimizedwhen(y-50)^2issmallest,i",
+     "want": "70\\sqrt{2"
+    },
+    {
+     "id": "test/prealgebra/1558.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 143,
+     "got": "1.25",
+     "want": "1.25"
+    },
+    {
+     "id": "test/geometry/178.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 5,
+     "got": "2",
+     "want": "2"
+    },
+    {
+     "id": "test/precalculus/285.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 512,
+     "got": "-z^2-z+1=0givesz=e^{\\pmi\\pi",
+     "want": "6"
+    },
+    {
+     "id": "test/algebra/305.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 86,
+     "got": "7",
+     "want": "5"
+    },
+    {
+     "id": "test/algebra/1265.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 136,
+     "got": "\\boxed{\\dfrac{3{2",
+     "want": "\\frac{3{2"
+    },
+    {
+     "id": "test/prealgebra/1388.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 41,
+     "got": "83",
+     "want": "83"
+    }
+   ]
+  },
+  "ifeval": {
+   "n": 15,
+   "passed": 10,
+   "rate": 0.6666666666666666,
+   "elapsed_s": 5.9,
+   "rows": [
+    {
+     "id": "ifeval_01",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 1
+    },
+    {
+     "id": "ifeval_02",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 5
+    },
+    {
+     "id": "ifeval_03",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 5
+    },
+    {
+     "id": "ifeval_04",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 9
+    },
+    {
+     "id": "ifeval_05",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 43
+    },
+    {
+     "id": "ifeval_06",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 1
+    },
+    {
+     "id": "ifeval_07",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 86
+    },
+    {
+     "id": "ifeval_08",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 6
+    },
+    {
+     "id": "ifeval_09",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 24
+    },
+    {
+     "id": "ifeval_10",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 5
+    },
+    {
+     "id": "ifeval_11",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 11
+    },
+    {
+     "id": "ifeval_12",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 16
+    },
+    {
+     "id": "ifeval_13",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 12
+    },
+    {
+     "id": "ifeval_14",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 28
+    },
+    {
+     "id": "ifeval_15",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 3
+    }
+   ]
+  },
+  "german": {
+   "n": 10,
+   "passed": 7,
+   "rate": 0.7,
+   "elapsed_s": 5.6,
+   "rows": [
+    {
+     "id": "de_01",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 9
+    },
+    {
+     "id": "de_02",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 20
+    },
+    {
+     "id": "de_03",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 9
+    },
+    {
+     "id": "de_04",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 14
+    },
+    {
+     "id": "de_05",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 8
+    },
+    {
+     "id": "de_06",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 41
+    },
+    {
+     "id": "de_07",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 31
+    },
+    {
+     "id": "de_08",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 76
+    },
+    {
+     "id": "de_09",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 13
+    },
+    {
+     "id": "de_10",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 48
+    }
+   ]
+  },
+  "a3": {
+   "runs": [
+    {
+     "run": 1,
+     "ok": true,
+     "passed": 6,
+     "total": 6,
+     "finish": "stop",
+     "gen_tokens": 1079,
+     "elapsed_s": 22.3,
+     "pytest_rc": 0
+    },
+    {
+     "run": 2,
+     "ok": true,
+     "passed": 6,
+     "total": 6,
+     "finish": "stop",
+     "gen_tokens": 1079,
+     "elapsed_s": 26.3,
+     "pytest_rc": 0
+    },
+    {
+     "run": 3,
+     "ok": true,
+     "passed": 6,
+     "total": 6,
+     "finish": "stop",
+     "gen_tokens": 1079,
+     "elapsed_s": 30.4,
+     "pytest_rc": 0
+    },
+    {
+     "run": 4,
+     "ok": true,
+     "passed": 6,
+     "total": 6,
+     "finish": "stop",
+     "gen_tokens": 1079,
+     "elapsed_s": 43.6,
+     "pytest_rc": 0
+    },
+    {
+     "run": 5,
+     "ok": true,
+     "passed": 6,
+     "total": 6,
+     "finish": "stop",
+     "gen_tokens": 1079,
+     "elapsed_s": 83.3,
+     "pytest_rc": 0
+    }
+   ],
+   "passed_runs": 5,
+   "total": 5
+  }
+ },
+ "peak_rss_gb": 33.6,
+ "elapsed_s": 493.3
+}

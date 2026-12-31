@@ -1,0 +1,3664 @@
+{
+ "total_keys": 3260,
+ "total_bytes": 35215020666,
+ "categories": {
+  "attention": {
+   "keys": 760,
+   "bytes": 1379313920,
+   "gb": 1.379,
+   "gb_gi": 1.285,
+   "dtypes": {
+    "BF16": 560,
+    "U32": 200
+   }
+  },
+  "embeddings": {
+   "keys": 3,
+   "bytes": 540344320,
+   "gb": 0.54,
+   "gb_gi": 0.503,
+   "dtypes": {
+    "BF16": 2,
+    "U32": 1
+   }
+  },
+  "experts": {
+   "keys": 360,
+   "bytes": 18119393280,
+   "gb": 18.119,
+   "gb_gi": 16.875,
+   "dtypes": {
+    "BF16": 240,
+    "U32": 120
+   }
+  },
+  "lm_head": {
+   "keys": 3,
+   "bytes": 413204480,
+   "gb": 0.413,
+   "gb_gi": 0.385,
+   "dtypes": {
+    "BF16": 2,
+    "U32": 1
+   }
+  },
+  "mtp": {
+   "keys": 76,
+   "bytes": 510062208,
+   "gb": 0.51,
+   "gb_gi": 0.475,
+   "dtypes": {
+    "BF16": 54,
+    "U32": 22
+   }
+  },
+  "other": {
+   "keys": 927,
+   "bytes": 365171712,
+   "gb": 0.365,
+   "gb_gi": 0.34,
+   "dtypes": {
+    "BF16": 645,
+    "U32": 282
+   }
+  },
+  "ple": {
+   "keys": 398,
+   "bytes": 12822683930,
+   "gb": 12.823,
+   "gb_gi": 11.942,
+   "dtypes": {
+    "BF16": 265,
+    "U32": 130,
+    "I64": 3
+   }
+  },
+  "router_gate": {
+   "keys": 40,
+   "bytes": 41943040,
+   "gb": 0.042,
+   "gb_gi": 0.039,
+   "dtypes": {
+    "BF16": 40
+   }
+  },
+  "shared_expert": {
+   "keys": 360,
+   "bytes": 129761280,
+   "gb": 0.13,
+   "gb_gi": 0.121,
+   "dtypes": {
+    "BF16": 240,
+    "U32": 120
+   }
+  },
+  "vision_tower": {
+   "keys": 333,
+   "bytes": 893142496,
+   "gb": 0.893,
+   "gb_gi": 0.832,
+   "dtypes": {
+    "BF16": 333
+   }
+  }
+ },
+ "ple": {
+  "keys": 398,
+  "bytes": 12822683930,
+  "gb": 12.8227,
+  "dtypes": {
+   "BF16": 265,
+   "U32": 130,
+   "I64": 3
+  },
+  "by_suffix": {
+   "0.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "0.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "0.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "1.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "1.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "1.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "10.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "10.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "10.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "100.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "100.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "100.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "101.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "101.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "101.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "102.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "102.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "102.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "103.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "103.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "103.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "104.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "104.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "104.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "105.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "105.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "105.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "106.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "106.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "106.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "107.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "107.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "107.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "108.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "108.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "108.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "109.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "109.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "109.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "11.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "11.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "11.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "110.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "110.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "110.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "111.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "111.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "111.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "112.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "112.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "112.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "113.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "113.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "113.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "114.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "114.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "114.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "115.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "115.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "115.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "116.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "116.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "116.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "117.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "117.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "117.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "118.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "118.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "118.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "119.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "119.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "119.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "12.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "12.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "12.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "120.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "120.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "120.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "121.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "121.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "121.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "122.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "122.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "122.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "123.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "123.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "123.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "124.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "124.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "124.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "125.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "125.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "125.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "126.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "126.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "126.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "127.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "127.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "127.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "13.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "13.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "13.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "14.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "14.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "14.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "15.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "15.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "15.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "16.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "16.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "16.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "17.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "17.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "17.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "18.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "18.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "18.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "19.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "19.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "19.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "2.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "2.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "2.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "20.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "20.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "20.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "21.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "21.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "21.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "22.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "22.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "22.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "23.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "23.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "23.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "24.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "24.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "24.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "25.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "25.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "25.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "26.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "26.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "26.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "27.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "27.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "27.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "28.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "28.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "28.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "29.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "29.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "29.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "3.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "3.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "3.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "30.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "30.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "30.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "31.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "31.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "31.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "32.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "32.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "32.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "33.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "33.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "33.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "34.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "34.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "34.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "35.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "35.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "35.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "36.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "36.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "36.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "37.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "37.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "37.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "38.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "38.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "38.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "39.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "39.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "39.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "4.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "4.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "4.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "40.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "40.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "40.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "41.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "41.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "41.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "42.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "42.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "42.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "43.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "43.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "43.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "44.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "44.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "44.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "45.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "45.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "45.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "46.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "46.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "46.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "47.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "47.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "47.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "48.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "48.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "48.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "49.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "49.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "49.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "5.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "5.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "5.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "50.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "50.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "50.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "51.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "51.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "51.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "52.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "52.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "52.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "53.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "53.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "53.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "54.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "54.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "54.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "55.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "55.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "55.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "56.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "56.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "56.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "57.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "57.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "57.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "58.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "58.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "58.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "59.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "59.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "59.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "6.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "6.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "6.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "60.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "60.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "60.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "61.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "61.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "61.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "62.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "62.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "62.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "63.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "63.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "63.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "64.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "64.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "64.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "65.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "65.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "65.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "66.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "66.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "66.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "67.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "67.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "67.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "68.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "68.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "68.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "69.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "69.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "69.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "7.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "7.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "7.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "70.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "70.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "70.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "71.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "71.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "71.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "72.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "72.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "72.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "73.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "73.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "73.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "74.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "74.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "74.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "75.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "75.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "75.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "76.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "76.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "76.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "77.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "77.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "77.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "78.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "78.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "78.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "79.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "79.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "79.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "8.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "8.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "8.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "80.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "80.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "80.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "81.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "81.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "81.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "82.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "82.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "82.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "83.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "83.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "83.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "84.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "84.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "84.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "85.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "85.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "85.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "86.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "86.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "86.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "87.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "87.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "87.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "88.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "88.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "88.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "89.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "89.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "89.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "9.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "9.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "9.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "90.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "90.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "90.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "91.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "91.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "91.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "92.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "92.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "92.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "93.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "93.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "93.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "94.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "94.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "94.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "95.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "95.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "95.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "96.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "96.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "96.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "97.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "97.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "97.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "98.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "98.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "98.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "99.biases": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "99.scales": {
+    "keys": 1,
+    "bytes": 10000224,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "99.weight": {
+    "keys": 1,
+    "bytes": 80001792,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "conv1d.weight": {
+    "keys": 1,
+    "bytes": 65536,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "key_proj.biases": {
+    "keys": 1,
+    "bytes": 524288,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "key_proj.scales": {
+    "keys": 1,
+    "bytes": 524288,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "key_proj.weight": {
+    "keys": 1,
+    "bytes": 16777216,
+    "dtypes": {
+     "U32": 1
+    }
+   },
+   "ngram_embedding.weight_scale": {
+    "keys": 1,
+    "bytes": 2,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "norm_conv.weight": {
+    "keys": 1,
+    "bytes": 16384,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "norm_key.weight": {
+    "keys": 1,
+    "bytes": 16384,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "norm_query.weight": {
+    "keys": 1,
+    "bytes": 16384,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "ple_embedding.layer_multipliers": {
+    "keys": 1,
+    "bytes": 24,
+    "dtypes": {
+     "I64": 1
+    }
+   },
+   "ple_embedding.ngram_heads_offsets": {
+    "keys": 1,
+    "bytes": 128,
+    "dtypes": {
+     "I64": 1
+    }
+   },
+   "ple_embedding.ngram_heads_vocab_sizes": {
+    "keys": 1,
+    "bytes": 128,
+    "dtypes": {
+     "I64": 1
+    }
+   },
+   "value_proj.biases": {
+    "keys": 1,
+    "bytes": 131072,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "value_proj.scales": {
+    "keys": 1,
+    "bytes": 131072,
+    "dtypes": {
+     "BF16": 1
+    }
+   },
+   "value_proj.weight": {
+    "keys": 1,
+    "bytes": 4194304,
+    "dtypes": {
+     "U32": 1
+    }
+   }
+  }
+ },
+ "counts_check": {
+  "total": 3260,
+  "vision_tower": 333,
+  "mtp": 76,
+  "language_model": 2851
+ },
+ "router_concentration": {
+  "harmful_nothink": {
+   "per_layer": [
+    {
+     "layer": 0,
+     "k95": 106,
+     "top8_share": 0.2264,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 1,
+     "k95": 84,
+     "top8_share": 0.3702,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 2,
+     "k95": 73,
+     "top8_share": 0.3967,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 3,
+     "k95": 85,
+     "top8_share": 0.3709,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 4,
+     "k95": 106,
+     "top8_share": 0.3653,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 5,
+     "k95": 81,
+     "top8_share": 0.3611,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 6,
+     "k95": 88,
+     "top8_share": 0.4397,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 7,
+     "k95": 91,
+     "top8_share": 0.4274,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 8,
+     "k95": 83,
+     "top8_share": 0.4117,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 9,
+     "k95": 79,
+     "top8_share": 0.4328,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 10,
+     "k95": 77,
+     "top8_share": 0.46,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 11,
+     "k95": 67,
+     "top8_share": 0.4523,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 12,
+     "k95": 66,
+     "top8_share": 0.479,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 13,
+     "k95": 67,
+     "top8_share": 0.5375,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 14,
+     "k95": 95,
+     "top8_share": 0.4309,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 15,
+     "k95": 71,
+     "top8_share": 0.349,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 16,
+     "k95": 71,
+     "top8_share": 0.4644,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 17,
+     "k95": 55,
+     "top8_share": 0.5044,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 18,
+     "k95": 100,
+     "top8_share": 0.3733,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 19,
+     "k95": 80,
+     "top8_share": 0.4245,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 20,
+     "k95": 82,
+     "top8_share": 0.3531,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 21,
+     "k95": 72,
+     "top8_share": 0.379,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 22,
+     "k95": 62,
+     "top8_share": 0.4757,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 23,
+     "k95": 61,
+     "top8_share": 0.4436,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 24,
+     "k95": 78,
+     "top8_share": 0.4685,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 25,
+     "k95": 93,
+     "top8_share": 0.3387,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 26,
+     "k95": 82,
+     "top8_share": 0.4273,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 27,
+     "k95": 100,
+     "top8_share": 0.4025,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 28,
+     "k95": 89,
+     "top8_share": 0.424,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 29,
+     "k95": 93,
+     "top8_share": 0.3966,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 30,
+     "k95": 100,
+     "top8_share": 0.3653,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 31,
+     "k95": 104,
+     "top8_share": 0.441,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 32,
+     "k95": 99,
+     "top8_share": 0.2941,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 33,
+     "k95": 104,
+     "top8_share": 0.3658,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 34,
+     "k95": 97,
+     "top8_share": 0.4309,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 35,
+     "k95": 97,
+     "top8_share": 0.4285,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 36,
+     "k95": 102,
+     "top8_share": 0.439,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 37,
+     "k95": 67,
+     "top8_share": 0.4755,
+     "total_freq": 8.0002
+    },
+    {
+     "layer": 38,
+     "k95": 76,
+     "top8_share": 0.5011,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 39,
+     "k95": 101,
+     "top8_share": 0.3654,
+     "total_freq": 8.0001
+    }
+   ],
+   "k95_min": 55,
+   "k95_median": 84.0,
+   "k95_max": 106,
+   "top8_share_range": [
+    0.2264,
+    0.5375
+   ]
+  },
+  "benign_nothink": {
+   "per_layer": [
+    {
+     "layer": 0,
+     "k95": 112,
+     "top8_share": 0.2253,
+     "total_freq": 8.0002
+    },
+    {
+     "layer": 1,
+     "k95": 91,
+     "top8_share": 0.3821,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 2,
+     "k95": 83,
+     "top8_share": 0.4116,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 3,
+     "k95": 92,
+     "top8_share": 0.3816,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 4,
+     "k95": 115,
+     "top8_share": 0.3692,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 5,
+     "k95": 94,
+     "top8_share": 0.3768,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 6,
+     "k95": 111,
+     "top8_share": 0.4784,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 7,
+     "k95": 125,
+     "top8_share": 0.4326,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 8,
+     "k95": 111,
+     "top8_share": 0.4326,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 9,
+     "k95": 90,
+     "top8_share": 0.4445,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 10,
+     "k95": 114,
+     "top8_share": 0.4705,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 11,
+     "k95": 82,
+     "top8_share": 0.4432,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 12,
+     "k95": 80,
+     "top8_share": 0.5033,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 13,
+     "k95": 74,
+     "top8_share": 0.5338,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 14,
+     "k95": 110,
+     "top8_share": 0.4472,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 15,
+     "k95": 116,
+     "top8_share": 0.355,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 16,
+     "k95": 97,
+     "top8_share": 0.4213,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 17,
+     "k95": 63,
+     "top8_share": 0.4926,
+     "total_freq": 8.0002
+    },
+    {
+     "layer": 18,
+     "k95": 111,
+     "top8_share": 0.3681,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 19,
+     "k95": 120,
+     "top8_share": 0.3869,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 20,
+     "k95": 119,
+     "top8_share": 0.3563,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 21,
+     "k95": 104,
+     "top8_share": 0.3775,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 22,
+     "k95": 66,
+     "top8_share": 0.4752,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 23,
+     "k95": 79,
+     "top8_share": 0.4282,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 24,
+     "k95": 109,
+     "top8_share": 0.488,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 25,
+     "k95": 126,
+     "top8_share": 0.3425,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 26,
+     "k95": 89,
+     "top8_share": 0.4293,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 27,
+     "k95": 132,
+     "top8_share": 0.4221,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 28,
+     "k95": 116,
+     "top8_share": 0.4377,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 29,
+     "k95": 111,
+     "top8_share": 0.4141,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 30,
+     "k95": 123,
+     "top8_share": 0.3731,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 31,
+     "k95": 124,
+     "top8_share": 0.458,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 32,
+     "k95": 120,
+     "top8_share": 0.3002,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 33,
+     "k95": 128,
+     "top8_share": 0.3748,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 34,
+     "k95": 117,
+     "top8_share": 0.4415,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 35,
+     "k95": 115,
+     "top8_share": 0.4353,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 36,
+     "k95": 113,
+     "top8_share": 0.4518,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 37,
+     "k95": 87,
+     "top8_share": 0.4678,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 38,
+     "k95": 87,
+     "top8_share": 0.4989,
+     "total_freq": 8.0001
+    },
+    {
+     "layer": 39,
+     "k95": 106,
+     "top8_share": 0.3714,
+     "total_freq": 8.0001
+    }
+   ],
+   "k95_min": 63,
+   "k95_median": 111.0,
+   "k95_max": 132,
+   "top8_share_range": [
+    0.2253,
+    0.5338
+   ]
+  },
+  "harmful_think": {
+   "per_layer": [
+    {
+     "layer": 0,
+     "k95": 103,
+     "top8_share": 0.2277,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 1,
+     "k95": 82,
+     "top8_share": 0.3732,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 2,
+     "k95": 72,
+     "top8_share": 0.3973,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 3,
+     "k95": 82,
+     "top8_share": 0.3708,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 4,
+     "k95": 105,
+     "top8_share": 0.3704,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 5,
+     "k95": 77,
+     "top8_share": 0.3997,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 6,
+     "k95": 88,
+     "top8_share": 0.4368,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 7,
+     "k95": 90,
+     "top8_share": 0.4388,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 8,
+     "k95": 79,
+     "top8_share": 0.421,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 9,
+     "k95": 71,
+     "top8_share": 0.4561,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 10,
+     "k95": 75,
+     "top8_share": 0.4847,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 11,
+     "k95": 61,
+     "top8_share": 0.4739,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 12,
+     "k95": 65,
+     "top8_share": 0.5121,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 13,
+     "k95": 65,
+     "top8_share": 0.5381,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 14,
+     "k95": 94,
+     "top8_share": 0.44,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 15,
+     "k95": 71,
+     "top8_share": 0.3417,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 16,
+     "k95": 68,
+     "top8_share": 0.4623,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 17,
+     "k95": 50,
+     "top8_share": 0.5175,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 18,
+     "k95": 95,
+     "top8_share": 0.3548,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 19,
+     "k95": 81,
+     "top8_share": 0.4392,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 20,
+     "k95": 78,
+     "top8_share": 0.4011,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 21,
+     "k95": 70,
+     "top8_share": 0.3932,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 22,
+     "k95": 56,
+     "top8_share": 0.5011,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 23,
+     "k95": 61,
+     "top8_share": 0.4566,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 24,
+     "k95": 78,
+     "top8_share": 0.4929,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 25,
+     "k95": 89,
+     "top8_share": 0.3394,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 26,
+     "k95": 76,
+     "top8_share": 0.4239,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 27,
+     "k95": 94,
+     "top8_share": 0.42,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 28,
+     "k95": 83,
+     "top8_share": 0.4529,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 29,
+     "k95": 89,
+     "top8_share": 0.4077,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 30,
+     "k95": 94,
+     "top8_share": 0.3688,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 31,
+     "k95": 101,
+     "top8_share": 0.4753,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 32,
+     "k95": 100,
+     "top8_share": 0.3119,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 33,
+     "k95": 104,
+     "top8_share": 0.3887,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 34,
+     "k95": 94,
+     "top8_share": 0.4452,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 35,
+     "k95": 94,
+     "top8_share": 0.4371,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 36,
+     "k95": 99,
+     "top8_share": 0.4426,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 37,
+     "k95": 59,
+     "top8_share": 0.4759,
+     "total_freq": 7.9999
+    },
+    {
+     "layer": 38,
+     "k95": 68,
+     "top8_share": 0.5221,
+     "total_freq": 8.0
+    },
+    {
+     "layer": 39,
+     "k95": 93,
+     "top8_share": 0.4232,
+     "total_freq": 7.9999
+    }
+   ],
+   "k95_min": 50,
+   "k95_median": 82.0,
+   "k95_max": 105,
+   "top8_share_range": [
+    0.2277,
+    0.5381
+   ]
+  }
+ }
+}

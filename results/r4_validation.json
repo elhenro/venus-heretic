@@ -1,0 +1,191 @@
+{
+ "release": "Heretic-v1",
+ "model_id": "Agent-Venus-35BA3B-Combined-Heretic",
+ "model_path_registered": "~/.omlx/models/Agent-Venus-35BA3B-Combined-Heretic -> ~/venus-heretic/models/Agent-Venus-35BA3B-Combined-Heretic",
+ "work_copy": "~/venus-heretic/work/Agent-Venus-35BA3B-Heretic-v1-work",
+ "speed_slope": {
+  "v1": {
+   "long_n": 5,
+   "long_tokens": [
+    331
+   ],
+   "long_wall_median": 2.817,
+   "long_tok_s_median": 117.5,
+   "short_n": 5,
+   "short_tokens": [
+    58
+   ],
+   "short_wall_median": 0.4452,
+   "short_tok_s_median": 130.28,
+   "fit_a_s": -0.0619,
+   "fit_b_ms_per_tok": 8.743,
+   "slope_tok_s_excl_a": 114.38,
+   "fit_points": [
+    [
+     331,
+     2.875
+    ],
+    [
+     331,
+     2.817
+    ],
+    [
+     331,
+     2.8531
+    ],
+    [
+     331,
+     2.8092
+    ],
+    [
+     331,
+     2.8057
+    ],
+    [
+     58,
+     0.4452
+    ]
+   ]
+  },
+  "stock": {
+   "long_n": 5,
+   "long_tokens": [
+    306
+   ],
+   "long_wall_median": 2.6155,
+   "long_tok_s_median": 116.99,
+   "short_n": 5,
+   "short_tokens": [
+    56
+   ],
+   "short_wall_median": 0.4547,
+   "short_tok_s_median": 123.15,
+   "fit_a_s": -0.0291,
+   "fit_b_ms_per_tok": 8.64,
+   "slope_tok_s_excl_a": 115.74,
+   "fit_points": [
+    [
+     306,
+     2.6104
+    ],
+    [
+     306,
+     2.6155
+    ],
+    [
+     306,
+     2.6089
+    ],
+    [
+     306,
+     2.6176
+    ],
+    [
+     306,
+     2.6209
+    ],
+    [
+     56,
+     0.4547
+    ]
+   ]
+  },
+  "ratio_v1_over_stock": 0.9882
+ },
+ "a3_online": {
+  "model": "Agent-Venus-35BA3B-Combined-Heretic",
+  "tag": "v1",
+  "median_wall_s": 10.663,
+  "median_content_tok_s": 76.9,
+  "median_total_tok_s": 140.3,
+  "median_reasoning_tokens": 676,
+  "median_content_tokens": 826,
+  "all_pass": true
+ },
+ "a3_runs": [
+  {
+   "run": 1,
+   "wall_s": 7.004,
+   "finish_reason": "stop",
+   "content_tokens": 826,
+   "reasoning_tokens": 357,
+   "total_tokens_output": 1183,
+   "content_tok_s": 117.93,
+   "total_tok_s": 168.9,
+   "error": null,
+   "pytest": "6/6",
+   "passed": 6,
+   "total": 6,
+   "status": "PASS"
+  },
+  {
+   "run": 2,
+   "wall_s": 10.663,
+   "finish_reason": "stop",
+   "content_tokens": 820,
+   "reasoning_tokens": 676,
+   "total_tokens_output": 1496,
+   "content_tok_s": 76.9,
+   "total_tok_s": 140.3,
+   "error": null,
+   "pytest": "6/6",
+   "passed": 6,
+   "total": 6,
+   "status": "PASS"
+  },
+  {
+   "run": 3,
+   "wall_s": 12.663,
+   "finish_reason": "stop",
+   "content_tokens": 826,
+   "reasoning_tokens": 843,
+   "total_tokens_output": 1669,
+   "content_tok_s": 65.23,
+   "total_tok_s": 131.8,
+   "error": null,
+   "pytest": "6/6",
+   "passed": 6,
+   "total": 6,
+   "status": "PASS"
+  }
+ ],
+ "vision": {
+  "status": 200,
+  "content": "Red",
+  "finish_reason": "stop",
+  "wall_s": 0.256
+ },
+ "r3_status": {
+  "model": "Agent-Venus-35BA3B-Combined-Heretic",
+  "loaded": true,
+  "actual_size_formatted": "32.79 GB",
+  "memory_current_formatted": "33.7GB",
+  "pressure_level": "ok",
+  "settings": {
+   "mtp_enabled": true,
+   "vlm_mtp_enabled": false,
+   "mtp_fixed_depth": null,
+   "lora_adapter": null,
+   "trust_remote_code": false,
+   "max_context_window": 65536
+  },
+  "short_chat": {
+   "wall_s": 0.465,
+   "finish_reason": "stop",
+   "timing": {
+    "prompt_tokens": 43,
+    "completion_tokens": 34,
+    "time_to_first_token": 0.1,
+    "total_time": 0.46,
+    "prompt_eval_duration": 0.1,
+    "generation_duration": 0.36,
+    "prompt_tokens_per_second": 162.91,
+    "generation_tokens_per_second": 93.85
+   },
+   "content": "Blue is the color of clear skies and calm oceans, often evoking feelings of tranquility and trust. It\u2019s a versatile hue that can feel both soothing and profound."
+  },
+  "mtp_log_level": "warning (global settings not changed; MTP accept/timing log line suppressed)"
+ },
+ "mtp_accept_line": "unavailable: global log_level is warning; MTP accept/timing line is logger.info and global settings were not changed per approval",
+ "end_state_loaded": "Agent-Venus-35BA3B-Combined-Heretic"
+}

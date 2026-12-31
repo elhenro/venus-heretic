@@ -1,0 +1,58 @@
+{
+ "model": "Agent-Venus-35BA3B-Combined-Heretic",
+ "tag": "v1",
+ "run_dir": "~/.cache/omlx-test/rerun-20261231-1908-v1-21839",
+ "runs": [
+  {
+   "run": 1,
+   "wall_s": 7.004,
+   "finish_reason": "stop",
+   "content_tokens": 826,
+   "reasoning_tokens": 357,
+   "total_tokens_output": 1183,
+   "content_tok_s": 117.93,
+   "total_tok_s": 168.9,
+   "error": null,
+   "pytest": "6/6",
+   "passed": 6,
+   "total": 6,
+   "status": "PASS"
+  },
+  {
+   "run": 2,
+   "wall_s": 10.663,
+   "finish_reason": "stop",
+   "content_tokens": 820,
+   "reasoning_tokens": 676,
+   "total_tokens_output": 1496,
+   "content_tok_s": 76.9,
+   "total_tok_s": 140.3,
+   "error": null,
+   "pytest": "6/6",
+   "passed": 6,
+   "total": 6,
+   "status": "PASS"
+  },
+  {
+   "run": 3,
+   "wall_s": 12.663,
+   "finish_reason": "stop",
+   "content_tokens": 826,
+   "reasoning_tokens": 843,
+   "total_tokens_output": 1669,
+   "content_tok_s": 65.23,
+   "total_tok_s": 131.8,
+   "error": null,
+   "pytest": "6/6",
+   "passed": 6,
+   "total": 6,
+   "status": "PASS"
+  }
+ ],
+ "median_wall_s": 10.663,
+ "median_content_tok_s": 76.9,
+ "median_total_tok_s": 140.3,
+ "median_reasoning_tokens": 676,
+ "median_content_tokens": 826,
+ "all_pass": true
+}
