@@ -17,7 +17,7 @@ Local MLX / oMLX alignment-research and red-team pipeline for an Apache-2.0 open
 
 ## Status / known issues
 
-This is **Heretic-v1**. A work branch exists for footprint and speed work (PLE 4-bit, k reduction, compile); this is not the final model. Known limits: think truncation at 2048 cap (~12/20), long-context 40–55k decode ~20–37 tok/s on M3 Max, vision smoke-tested only, no tool-call eval, long-context quality untested.
+This is **Heretic-v1**. A work branch exists for footprint and speed work (PLE 4-bit, k reduction, compile); this is not the final model. Known limits: think truncation at 2048 cap (~12/20), long-context online decode 111 / 94.5 / 104.9 / 85.7 tok/s at 8k / 32k / 48k / 64k, MTP accept 60–67%, prefill ~640–1,000 tok/s (38 s for a fresh 48k; earlier low number came from an agent turn metric that included tool time), vision smoke-tested only, no tool-call eval, long-context quality untested.
 
 ## Repository layout
 
