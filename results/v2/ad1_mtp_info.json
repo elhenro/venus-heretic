@@ -1,0 +1,8 @@
+{
+ "log_level_during_capture": "info",
+ "log_level_restored": "warning",
+ "mtp_lines": [
+  "2027-01-01 01:55:00,378 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - [-] - MTP[19] finish=length tokens=64 cycles=37 tok/cycle=1.73 accept=25/36 (69.4%) depth[d1=25/34,d2=0/2,d3=0/0] d0=3 emits[init=2,draft=25,bonus=26,verify=11] timing[backbone=493.6ms mtp=22.0ms sample=0.7ms cache=12.4ms]"
+ ],
+ "new_log_chars": 1749
+}

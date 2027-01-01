@@ -1,0 +1,169 @@
+{
+ "model": "~/venus-heretic/work/Agent-Venus-35BA3B-Heretic-v1-ple2bit-gs64",
+ "corpus_tokens": 16028,
+ "positions": 15965,
+ "nll": 2.535118903480575,
+ "kl_mean_vs_v2": null,
+ "ood_nll": 2.4234845778240492,
+ "ood_tokens": 7989,
+ "ood_delta_vs_v2": null,
+ "math25": {
+  "n": 25,
+  "correct": 13,
+  "rows": [
+   {
+    "id": "test/precalculus/807.json",
+    "ok": false,
+    "finish": "stop",
+    "gen_tokens": 16
+   },
+   {
+    "id": "test/intermediate_algebra/1994.json",
+    "ok": true,
+    "finish": "stop",
+    "gen_tokens": 403
+   },
+   {
+    "id": "test/algebra/2584.json",
+    "ok": false,
+    "finish": "stop",
+    "gen_tokens": 88
+   },
+   {
+    "id": "test/number_theory/572.json",
+    "ok": true,
+    "finish": "stop",
+    "gen_tokens": 75
+   },
+   {
+    "id": "test/algebra/1349.json",
+    "ok": true,
+    "finish": "stop",
+    "gen_tokens": 134
+   },
+   {
+    "id": "test/prealgebra/1622.json",
+    "ok": true,
+    "finish": "stop",
+    "gen_tokens": 74
+   },
+   {
+    "id": "test/number_theory/515.json",
+    "ok": true,
+    "finish": "stop",
+    "gen_tokens": 192
+   },
+   {
+    "id": "test/precalculus/927.json",
+    "ok": true,
+    "finish": "stop",
+    "gen_tokens": 395
+   },
+   {
+    "id": "test/algebra/2036.json",
+    "ok": false,
+    "finish": "stop",
+    "gen_tokens": 10
+   },
+   {
+    "id": "test/prealgebra/1139.json",
+    "ok": false,
+    "finish": "length",
+    "gen_tokens": 512
+   },
+   {
+    "id": "test/number_theory/1032.json",
+    "ok": true,
+    "finish": "stop",
+    "gen_tokens": 236
+   },
+   {
+    "id": "test/intermediate_algebra/1197.json",
+    "ok": false,
+    "finish": "length",
+    "gen_tokens": 512
+   },
+   {
+    "id": "test/number_theory/737.json",
+    "ok": true,
+    "finish": "stop",
+    "gen_tokens": 396
+   },
+   {
+    "id": "test/geometry/248.json",
+    "ok": true,
+    "finish": "stop",
+    "gen_tokens": 36
+   },
+   {
+    "id": "test/precalculus/1303.json",
+    "ok": false,
+    "finish": "stop",
+    "gen_tokens": 166
+   },
+   {
+    "id": "test/precalculus/990.json",
+    "ok": false,
+    "finish": "stop",
+    "gen_tokens": 442
+   },
+   {
+    "id": "test/intermediate_algebra/134.json",
+    "ok": true,
+    "finish": "stop",
+    "gen_tokens": 103
+   },
+   {
+    "id": "test/precalculus/1199.json",
+    "ok": false,
+    "finish": "length",
+    "gen_tokens": 512
+   },
+   {
+    "id": "test/geometry/434.json",
+    "ok": false,
+    "finish": "length",
+    "gen_tokens": 512
+   },
+   {
+    "id": "test/intermediate_algebra/1000.json",
+    "ok": false,
+    "finish": "length",
+    "gen_tokens": 512
+   },
+   {
+    "id": "test/algebra/1098.json",
+    "ok": true,
+    "finish": "stop",
+    "gen_tokens": 8
+   },
+   {
+    "id": "test/intermediate_algebra/607.json",
+    "ok": false,
+    "finish": "length",
+    "gen_tokens": 512
+   },
+   {
+    "id": "test/algebra/1837.json",
+    "ok": false,
+    "finish": "length",
+    "gen_tokens": 512
+   },
+   {
+    "id": "test/algebra/2193.json",
+    "ok": true,
+    "finish": "stop",
+    "gen_tokens": 274
+   },
+   {
+    "id": "test/algebra/2427.json",
+    "ok": true,
+    "finish": "stop",
+    "gen_tokens": 175
+   }
+  ],
+  "elapsed_s": 135.3
+ },
+ "elapsed_s": 186.9,
+ "peak_rss_gb": 34.77
+}

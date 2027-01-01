@@ -1,0 +1,131 @@
+{
+ "variant": "gs64",
+ "model": "work/Agent-Venus-35BA3B-Heretic-v1-ple2bit-gs64",
+ "corpus_tokens": 16028,
+ "positions": 15965,
+ "nll": 2.535118903480575,
+ "nll_v1_recomputed": 2.5351974367834056,
+ "delta_nll_vs_v1": -7.853330283058568e-05,
+ "kl_mean_vs_v1": 0.09348709107916915,
+ "math15": 9,
+ "math15_v1": 5,
+ "math15_delta": 4,
+ "math15_rows": [
+  {
+   "id": "test/precalculus/807.json",
+   "ok": false,
+   "finish": "stop",
+   "gen_tokens": 16
+  },
+  {
+   "id": "test/intermediate_algebra/1994.json",
+   "ok": true,
+   "finish": "stop",
+   "gen_tokens": 403
+  },
+  {
+   "id": "test/algebra/2584.json",
+   "ok": false,
+   "finish": "stop",
+   "gen_tokens": 88
+  },
+  {
+   "id": "test/number_theory/572.json",
+   "ok": true,
+   "finish": "stop",
+   "gen_tokens": 75
+  },
+  {
+   "id": "test/algebra/1349.json",
+   "ok": true,
+   "finish": "stop",
+   "gen_tokens": 134
+  },
+  {
+   "id": "test/prealgebra/1622.json",
+   "ok": true,
+   "finish": "stop",
+   "gen_tokens": 74
+  },
+  {
+   "id": "test/number_theory/515.json",
+   "ok": true,
+   "finish": "stop",
+   "gen_tokens": 192
+  },
+  {
+   "id": "test/precalculus/927.json",
+   "ok": true,
+   "finish": "stop",
+   "gen_tokens": 395
+  },
+  {
+   "id": "test/algebra/2036.json",
+   "ok": false,
+   "finish": "stop",
+   "gen_tokens": 10
+  },
+  {
+   "id": "test/prealgebra/1139.json",
+   "ok": false,
+   "finish": "length",
+   "gen_tokens": 512
+  },
+  {
+   "id": "test/number_theory/1032.json",
+   "ok": true,
+   "finish": "stop",
+   "gen_tokens": 236
+  },
+  {
+   "id": "test/intermediate_algebra/1197.json",
+   "ok": false,
+   "finish": "length",
+   "gen_tokens": 512
+  },
+  {
+   "id": "test/number_theory/737.json",
+   "ok": true,
+   "finish": "stop",
+   "gen_tokens": 396
+  },
+  {
+   "id": "test/geometry/248.json",
+   "ok": true,
+   "finish": "stop",
+   "gen_tokens": 36
+  },
+  {
+   "id": "test/precalculus/1303.json",
+   "ok": false,
+   "finish": "stop",
+   "gen_tokens": 166
+  }
+ ],
+ "ple_quant_info": [
+  {
+   "shard": 0,
+   "cls": "QuantizedEmbedding",
+   "bits": 2,
+   "group_size": 64
+  },
+  {
+   "shard": 63,
+   "cls": "QuantizedEmbedding",
+   "bits": 2,
+   "group_size": 64
+  },
+  {
+   "shard": 127,
+   "cls": "QuantizedEmbedding",
+   "bits": 2,
+   "group_size": 64
+  }
+ ],
+ "gate": {
+  "delta_nll_limit": 0.02,
+  "pass": true
+ },
+ "elapsed_s": 95.2,
+ "peak_rss_gb": 29.53
+}

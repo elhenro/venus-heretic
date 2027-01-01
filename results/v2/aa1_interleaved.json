@@ -1,0 +1,209 @@
+{
+ "harness": "offline full-model forward; 128 greedy tokens; salted prompts; warm-up at 0k per config load; 3 interleaved repeats v1/gs64; 0k and 32k",
+ "runs": [
+  {
+   "rep": 1,
+   "config": "v1",
+   "rung_tokens": 0,
+   "context_tokens": 69,
+   "prompt_tokens": 69,
+   "prefill_s": 0.1105,
+   "decode_tokens": 128,
+   "decode_s": 1.8986,
+   "decode_tok_s": 67.418,
+   "ms_per_token": 14.833
+  },
+  {
+   "rep": 1,
+   "config": "v1",
+   "rung_tokens": 32768,
+   "context_tokens": 32768,
+   "prompt_tokens": 73,
+   "prefill_s": 28.2583,
+   "decode_tokens": 128,
+   "decode_s": 2.2448,
+   "decode_tok_s": 57.021,
+   "ms_per_token": 17.537
+  },
+  {
+   "rep": 1,
+   "config": "gs64",
+   "rung_tokens": 0,
+   "context_tokens": 70,
+   "prompt_tokens": 70,
+   "prefill_s": 0.1174,
+   "decode_tokens": 128,
+   "decode_s": 1.8643,
+   "decode_tok_s": 68.659,
+   "ms_per_token": 14.565
+  },
+  {
+   "rep": 1,
+   "config": "gs64",
+   "rung_tokens": 32768,
+   "context_tokens": 32768,
+   "prompt_tokens": 74,
+   "prefill_s": 26.5974,
+   "decode_tokens": 128,
+   "decode_s": 2.2038,
+   "decode_tok_s": 58.082,
+   "ms_per_token": 17.217
+  },
+  {
+   "rep": 2,
+   "config": "v1",
+   "rung_tokens": 0,
+   "context_tokens": 69,
+   "prompt_tokens": 69,
+   "prefill_s": 0.1102,
+   "decode_tokens": 128,
+   "decode_s": 1.8677,
+   "decode_tok_s": 68.534,
+   "ms_per_token": 14.591
+  },
+  {
+   "rep": 2,
+   "config": "v1",
+   "rung_tokens": 32768,
+   "context_tokens": 32768,
+   "prompt_tokens": 73,
+   "prefill_s": 29.2122,
+   "decode_tokens": 128,
+   "decode_s": 2.4686,
+   "decode_tok_s": 51.851,
+   "ms_per_token": 19.286
+  },
+  {
+   "rep": 2,
+   "config": "gs64",
+   "rung_tokens": 0,
+   "context_tokens": 70,
+   "prompt_tokens": 70,
+   "prefill_s": 0.1226,
+   "decode_tokens": 128,
+   "decode_s": 1.8703,
+   "decode_tok_s": 68.437,
+   "ms_per_token": 14.612
+  },
+  {
+   "rep": 2,
+   "config": "gs64",
+   "rung_tokens": 32768,
+   "context_tokens": 32768,
+   "prompt_tokens": 74,
+   "prefill_s": 28.3669,
+   "decode_tokens": 128,
+   "decode_s": 2.3641,
+   "decode_tok_s": 54.144,
+   "ms_per_token": 18.469
+  },
+  {
+   "rep": 3,
+   "config": "v1",
+   "rung_tokens": 0,
+   "context_tokens": 69,
+   "prompt_tokens": 69,
+   "prefill_s": 0.1214,
+   "decode_tokens": 128,
+   "decode_s": 1.8725,
+   "decode_tok_s": 68.358,
+   "ms_per_token": 14.629
+  },
+  {
+   "rep": 3,
+   "config": "v1",
+   "rung_tokens": 32768,
+   "context_tokens": 32768,
+   "prompt_tokens": 73,
+   "prefill_s": 30.3715,
+   "decode_tokens": 128,
+   "decode_s": 2.62,
+   "decode_tok_s": 48.854,
+   "ms_per_token": 20.469
+  },
+  {
+   "rep": 3,
+   "config": "gs64",
+   "rung_tokens": 0,
+   "context_tokens": 70,
+   "prompt_tokens": 70,
+   "prefill_s": 0.1237,
+   "decode_tokens": 128,
+   "decode_s": 1.984,
+   "decode_tok_s": 64.518,
+   "ms_per_token": 15.5
+  },
+  {
+   "rep": 3,
+   "config": "gs64",
+   "rung_tokens": 32768,
+   "context_tokens": 32768,
+   "prompt_tokens": 74,
+   "prefill_s": 33.4321,
+   "decode_tokens": 128,
+   "decode_s": 2.6977,
+   "decode_tok_s": 47.448,
+   "ms_per_token": 21.076
+  }
+ ],
+ "summary": {
+  "v1": {
+   "0": {
+    "values": [
+     67.418,
+     68.358,
+     68.534
+    ],
+    "median": 68.358,
+    "min": 67.418,
+    "max": 68.534
+   },
+   "32768": {
+    "values": [
+     48.854,
+     51.851,
+     57.021
+    ],
+    "median": 51.851,
+    "min": 48.854,
+    "max": 57.021
+   }
+  },
+  "gs64": {
+   "0": {
+    "values": [
+     64.518,
+     68.437,
+     68.659
+    ],
+    "median": 68.437,
+    "min": 64.518,
+    "max": 68.659
+   },
+   "32768": {
+    "values": [
+     47.448,
+     54.144,
+     58.082
+    ],
+    "median": 54.144,
+    "min": 47.448,
+    "max": 58.082
+   }
+  }
+ },
+ "median_delta": {
+  "0": {
+   "v1_median": 68.358,
+   "gs64_median": 68.437,
+   "delta_pct": 0.12
+  },
+  "32768": {
+   "v1_median": 51.851,
+   "gs64_median": 54.144,
+   "delta_pct": 4.42
+  }
+ },
+ "gap_above_5pct": false,
+ "elapsed_s": 269.0
+}

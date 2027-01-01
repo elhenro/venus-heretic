@@ -29,3 +29,15 @@ No harmful prompt or completion text is included; refusal data is counts, indice
 - A3: 3/3 PASS; median wall 10.66 s; median content 76.9 tok/s; median total 140.3 tok/s.
 - Vision: 8x8 red PNG returned "Red", HTTP 200.
 - Model tree: 62 active modules merged, 186/3260 keys changed; vision/MTP untouched.
+
+## v2 — PLE 2-bit gs64
+
+- Weights: 7 shards, **28.815 GB** (v1 ~33 GB; 18% smaller).
+- Corpus NLL 2.535119 (v1 2.535197, Δ −0.000078); OOD NLL 2.423485 vs v1 2.404187 (Δ +0.01930).
+- Refusal 2/100 no-think (indices 37, 67); online spot check hard indices 37/59/67 refused, benign sensitive 0/10.
+- MATH-50 27/50 (v1 21/50); IFEval 11/15 (v1 10/15); German 8/10 (v1 7/10); A3 5/5.
+- Interleaved offline decode vs v1: 0k +0.12%; 32k +4.42%.
+- Online with `mtp_fixed_depth=1`: 0k 126.0 tok/s, 8k 123.0 tok/s, 32k 98.6 tok/s median (M3 Max, MTP on). Depth 1 vs adaptive null at 0k/8k improves; at 32k essentially tied (+0.5%).
+- Depth sweep result: PLE 2-bit gs64 model, fixed depth 1; depth 2-5 lose to the added row cost.
+
+Result JSONs: `results/v2/`.

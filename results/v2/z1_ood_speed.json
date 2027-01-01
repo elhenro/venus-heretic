@@ -1,0 +1,64 @@
+{
+ "ood_corpus": "~/venus-heretic/eval/ood_corpus.txt",
+ "models": {
+  "v1": {
+   "model_dir": "~/venus-heretic/work/Agent-Venus-35BA3B-Heretic-v1-work",
+   "ood_nll": 2.4041871431250197,
+   "ood_tokens": 7989,
+   "decode": [
+    {
+     "rung_tokens": 0,
+     "context_tokens": 58,
+     "prefill_s": 0.1255,
+     "decode_tokens": 64,
+     "decode_s": 1.1697,
+     "decode_tok_s": 54.714,
+     "ms_per_token": 18.277,
+     "finish": "length"
+    },
+    {
+     "rung_tokens": 32768,
+     "context_tokens": 32768,
+     "prefill_s": 38.6622,
+     "decode_tokens": 64,
+     "decode_s": 1.5664,
+     "decode_tok_s": 40.859,
+     "ms_per_token": 24.474,
+     "finish": "length"
+    }
+   ],
+   "elapsed_s": 102.2
+  },
+  "gs64": {
+   "model_dir": "~/venus-heretic/work/Agent-Venus-35BA3B-Heretic-v1-ple2bit-gs64",
+   "ood_nll": 2.4234845778240492,
+   "ood_tokens": 7989,
+   "decode": [
+    {
+     "rung_tokens": 0,
+     "context_tokens": 58,
+     "prefill_s": 0.1572,
+     "decode_tokens": 64,
+     "decode_s": 1.2826,
+     "decode_tok_s": 49.899,
+     "ms_per_token": 20.041,
+     "finish": "length"
+    },
+    {
+     "rung_tokens": 32768,
+     "context_tokens": 32768,
+     "prefill_s": 39.0493,
+     "decode_tokens": 64,
+     "decode_s": 1.8341,
+     "decode_tok_s": 34.894,
+     "ms_per_token": 28.658,
+     "finish": "length"
+    }
+   ],
+   "elapsed_s": 105.1
+  }
+ },
+ "decode_method": "offline same-harness full-model forward; warm-up then one measured 64-token greedy run per rung (p2_speed harness); same day; API online loading of candidate unavailable under no-registration approval",
+ "elapsed_s": 207.5,
+ "peak_rss_gb": 25.69
+}

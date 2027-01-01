@@ -21,3 +21,13 @@
 - **Gate shift rejected.** A constant negative bias on top router rows (`c ≈ -2.5`) was studied offline; it did not clear the online-path refusal/target bar cleanly enough and added another intervention to validate. Rejected in favor of the simpler combined-adapter merge.
 - **Combined adapter alone baked.** 3/100 no-think refusals, clean A3 capability, and speed recovery after merging (runtime adapter had a large overhead; merged slope returned to ~99% of stock).
 - **Runtime LoRA not used in final artifact.** The merged checkpoint removes runtime LoRA overhead; MTP and vision weights remain untouched.
+
+## v2 — PLE 2-bit gs64
+
+- Starting point: frozen v1 checkpoint (combined Heretic adapter already merged; vision, MTP, LM head, embeddings, router, routed experts untouched).
+- PLE change only: `ngram_embedding` table requantized from 4-bit gs32 to **2-bit gs64** affine across all 128 shard bases; shards compacted.
+- Everything else unchanged from v1: oQ4e quantized weights, 7 shards, 28.815 GB total.
+- Quality/refusal/speed battery: see `results/v2/` and `docs/results.md`.
+- Quantization decision: 2-bit gs64 passed the dNLL gate (corpus Δ −0.000078, OOD Δ +0.0193), with MATH 27/50, IFEval 11/15, German 8/10, A3 5/5 and refusal 2/100.
+- Recommended serving setting: `mtp_fixed_depth=1` (worth +10% at 0k and +17% at 8k on M3 Max; tie at 32k).
+- Decoder-layer compile was tested and not adopted (0.9% gain on the server path).
