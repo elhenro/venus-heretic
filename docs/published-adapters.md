@@ -248,19 +248,28 @@ embeddings or `lm_head`.
   `harness-hub/Qwen4-35B-A3B-omp-adapted-GGUF`; previous xhigh-only preview exists.
 - Local v2 attempt: `scripts/merge_v3omp.py` (grid-aware: fp32 base + combined + omp, no
   bf16_rne, reuse v2 scales/biases, rewrite only packed weight ints) **failed its gate**
-  (`mean proj_vs_zero = 0.8883 < 0.90`, min 0.8388 L35 `v_proj`, 32/40 < 0.90), so no
-  clone/build/upload was made; audit at `audit/v3omp-merge-audit-gatefail.json`.
-- Follow-up fp16 mode (`scripts/merge_v3omp.py --targets-fp16`): `dequant_v2_fp32 + 2.0·Δomp`
-  stored as F16 on the 40 full-attention `q/k/v/o` targets (v2 `.scales`/`.biases` removed;
-  config entries `false` in both quantization maps; 3,140 non-target payloads byte-identical;
-  shards 4–7 byte-identical). Gate **passed**: `mean proj_vs_zero = 0.998450`, min 0.994879
-  (L35 `v_proj`), 0/40 below 0.90; fp16-rounding survival 0.998450; `|dQ|/|d|=1.02137` mean;
-  dir delta +255,567,192 B (`+0.2556 GB`, not +0.18 GB). oMLX VLM-engine load check on the
-  staging dir passed (load 6.79 s; first 8 tokens `The user wants a simple greeting. I`).
-  Audit at `audit/v3omp-merge-audit.json`; uploaded to
-  `https://huggingface.co/elhenro/Agent-Venus-35BA3B-Heretic-MLX-PLE2bit-omp` at commit
-  `9ca5e403489b9960d0bdb3c2f34ab63fa5bd7c64` (public, 37 files / 29,119,451,918 B, verified
-  via HF API: all sizes match, config/index/README/SHA256SUMS hashes match).
+  (`mean proj_vs_zero = 0.8883 < 0.90`, min 0.8388 L35 `v_proj`, 32/40 < 0.90); audit at
+  `results/v3-omp/v3omp-merge-audit-gatefail.json`.
+- fp16 fallback (`scripts/merge_v3omp.py --targets-fp16`): `dequant_v2_fp32 + 2.0·Δomp`
+  stored as F16 on the 40 full-attention `q/k/v/o` targets passed the merge gate
+  (`mean proj_vs_zero = 0.998450`, min 0.994879 L35 `v_proj`, 0/40 below 0.90) and was
+  briefly published as HF revision `9ca5e403489b9960d0bdb3c2f34ab63fa5bd7c64`. **Deprecated:
+  do not use that revision** — MLX promotes fp16+bf16 ops to f32, `qsa_rows` Metal compile
+  fails at ≥2048-token prefill, and default oMLX loads return HTTP 500 unless
+  `activation_fp16_enabled=true`.
+- Final v3-omp bfloat16 build (`scripts/build_v3omp_bf16targets.py`): 40 `self_attn`
+  `q/k/v/o` targets stored BF16 (`.scales`/`.biases` removed; `quantization[path]=false` and
+  `quantization_config[path]=false`), 3,140 non-target payloads byte-identical, shards 4–7
+  byte-identical; `proj_vs_zero` mean **0.991375**, min **0.985523** (L11 `o_proj`), max
+  **1.000713**, 0/40 below 0.90; weight rel L2 **0.156%**; shards 29,070,911,115 B / 37 files /
+  29,119,453,081 B upload total. Default load (`activation_fp16_enabled=false`): 4.94 s,
+  short prompt 200, 3033-token prompt 200 (`LONG_PROMPT_OK`), 0 Metal errors. Capability
+  parity probe (greedy temp 0, capability-v1, 130 cases): v3-omp 104/130 raw / math 32/49
+  completed (65.3%) vs v2 102/130 / math 29/47 (61.7%) — within the ±7 pp noise band;
+  overall probe verdict remains INCONCLUSIVE. Uploaded to
+  `https://huggingface.co/elhenro/Agent-Venus-35BA3B-Heretic-MLX-4bit-omp` at commit
+  `e9605df4a883d1546ccca38cc6516141cc0bfc80` (37 files, 29,119,453,081 B; HF API verified
+  all sizes, 40× `false` in both quantization maps, README/SHA256SUMS hashes).
 - Links: blog https://huggingface.co/blog/qwen4-harness-adapters ; omp
   https://github.com/can1357/oh-my-pi ; GGUF `harness-hub/Qwen4-35B-A3B-omp-adapted-GGUF`.
 

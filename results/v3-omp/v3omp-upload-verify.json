@@ -1,0 +1,18 @@
+{
+ "repo_id": "elhenro/Agent-Venus-35BA3B-Heretic-MLX-4bit-omp",
+ "head_sha": "e9605df4a883d1546ccca38cc6516141cc0bfc80",
+ "files": 37,
+ "remote_total_bytes": 29119453081,
+ "local_total_bytes": 29119453081,
+ "size_mismatch": [],
+ "missing_remote": [],
+ "extra_remote": [],
+ "config_false_counts": {
+  "quantization": 40,
+  "quantization_config": 40
+ },
+ "old_card_era_total_29119452212_gone": true,
+ "readme_sha256": "199e1aef8f45d6a56fa1b9ddca619a69fd6b431317c826934dab25a84551f7e7",
+ "sha256sums_sha256": "3a73a2606948d163df4873c58e889514a2b59768a335e43a773cbf8045a2fa6b",
+ "note": "target expected 29,119,463,478 B was candidate dir total incl .cache (13,596 B) before card rewrite; 37 upload-file total is 29,119,453,081 B"
+}
