@@ -198,6 +198,17 @@ embeddings or `lm_head`.
   `...-hermes-adapted-xhigh-preview` exists.
 - Links: blog (same); Hermes Agent https://github.com/NousResearch/hermes-agent ; GGUF
   `harness-hub/Qwen4-35B-A3B-hermes-adapted-GGUF`.
+- Local v3a-hermes bfloat16 build (`scripts/build_v3a_hermes_bf16targets.py`): v2 dequant
+  + 2.0·Δ_hermes stored BF16 on the 40 full-attention q/k/v/o targets (combined stays baked
+  in v2, not re-added); `.scales`/`.biases` removed; `quantization[path]=false` and
+  `quantization_config[path]=false`; 3,140 non-target payloads byte-identical, shards 4–7
+  byte-identical; `proj_vs_zero` mean **0.991643**, min 0.985012 (L11 `o_proj`), max
+  0.999873, 0/40 below 0.90; weight rel L2 0.156%. Default load (`activation_fp16_enabled=false`):
+  short 200, 3033-token prompt 200 (`HERMES_LONG_OK`). Greedy parity probe: 99/130 raw
+  (math completed 27/47, 57.4%) vs v2 102/130 (29/47, 61.7%) — within ±7 pp noise; overall
+  verdict INCONCLUSIVE. Published at
+  `https://huggingface.co/elhenro/Agent-Venus-35BA3B-Heretic-MLX-4bit-hermes`, commit
+  `8e7371d9d225fb450a01ba062e019b8964794aac` (37 files, 29,119,452,560 B; verified via HF API).
 
 ### 2.5 `harness-hub/Qwen4-35B-A3B-omp-adapted`
 

@@ -1,0 +1,1004 @@
+{
+ "schema": "venus-training-prep/v3a_hermes_bf16targets/1",
+ "candidate": "v3a-hermes-bf16targets",
+ "description": "v2 + hermes-adapted delta on 40 full-attention q/k/v/o targets stored BF16; config quantization[path]=false; no activation_fp16 recast",
+ "generated_utc": "2027-01-02T12:08:26Z",
+ "src": "/Users/henryschober/venus-heretic/work/Agent-Venus-35BA3B-Heretic-v1-ple2bit-gs64",
+ "dst": "/Users/henryschober/llm-lab/venus-training-prep/Agent-Venus-35BA3B-Heretic-v1-ple2bit-gs64-hermes-bf16targets",
+ "targets": {
+  "layers": [
+   3,
+   7,
+   11,
+   15,
+   19,
+   23,
+   27,
+   31,
+   35,
+   39
+  ],
+  "modules": 40,
+  "target_shards": [
+   "model-00001-of-00007.safetensors",
+   "model-00002-of-00007.safetensors",
+   "model-00003-of-00007.safetensors"
+  ],
+  "removed_keys": 80
+ },
+ "hermes_adapter": {
+  "repo": "harness-hub/Qwen4-35B-A3B-hermes-adapted",
+  "rev": "0f0d06794234584b0427724456b676bf9094c340",
+  "path": "/Users/henryschober/llm-lab/venus-training-prep/.cache/hermes-adapted/adapter_model.safetensors",
+  "sha256": "d84015372ade6942268be528ddaaeaece42958905de8b94c9bd34e41fdad3588",
+  "r": 32,
+  "alpha": 64.0,
+  "scale": 2.0,
+  "modules": 40
+ },
+ "gates": {
+  "mean_proj_vs_zero": 0.9916426251724735,
+  "min_proj_vs_zero": 0.9850117227305871,
+  "argmin": "language_model.model.layers.11.self_attn.o_proj",
+  "count_below_0_90": 0,
+  "total": 40,
+  "readback_ok": true,
+  "non_target_keys_byte_identical": 3140,
+  "non_target_shards_byte_identical": [
+   "model-00004-of-00007.safetensors",
+   "model-00005-of-00007.safetensors",
+   "model-00006-of-00007.safetensors",
+   "model-00007-of-00007.safetensors"
+  ],
+  "structural_failures": []
+ },
+ "per_layer": [
+  {
+   "layer": 3,
+   "mean_proj_vs_zero": 0.9922010723319483,
+   "min_proj_vs_zero": 0.9900297326636289,
+   "by_submodule": {
+    "q_proj": 0.994577352109392,
+    "k_proj": 0.9908261517001133,
+    "v_proj": 0.9900297326636289,
+    "o_proj": 0.9933710528546592
+   }
+  },
+  {
+   "layer": 7,
+   "mean_proj_vs_zero": 0.992834048625817,
+   "min_proj_vs_zero": 0.991507842855551,
+   "by_submodule": {
+    "q_proj": 0.9942462984195695,
+    "k_proj": 0.9917719891248766,
+    "v_proj": 0.991507842855551,
+    "o_proj": 0.9938100641032711
+   }
+  },
+  {
+   "layer": 11,
+   "mean_proj_vs_zero": 0.9898786740207072,
+   "min_proj_vs_zero": 0.9850117227305871,
+   "by_submodule": {
+    "q_proj": 0.9934253487077878,
+    "k_proj": 0.9912837500956735,
+    "v_proj": 0.9897938745487803,
+    "o_proj": 0.9850117227305871
+   }
+  },
+  {
+   "layer": 15,
+   "mean_proj_vs_zero": 0.9913267462521194,
+   "min_proj_vs_zero": 0.9870758941909678,
+   "by_submodule": {
+    "q_proj": 0.9937176477177896,
+    "k_proj": 0.9927545324487749,
+    "v_proj": 0.9917589106509453,
+    "o_proj": 0.9870758941909678
+   }
+  },
+  {
+   "layer": 19,
+   "mean_proj_vs_zero": 0.9910088921604406,
+   "min_proj_vs_zero": 0.9851782872583098,
+   "by_submodule": {
+    "q_proj": 0.9947590932234398,
+    "k_proj": 0.9903461362687231,
+    "v_proj": 0.9937520518912897,
+    "o_proj": 0.9851782872583098
+   }
+  },
+  {
+   "layer": 23,
+   "mean_proj_vs_zero": 0.9926151875331618,
+   "min_proj_vs_zero": 0.9885417537756295,
+   "by_submodule": {
+    "q_proj": 0.9946450076636768,
+    "k_proj": 0.9897820337712152,
+    "v_proj": 0.9974919549221257,
+    "o_proj": 0.9885417537756295
+   }
+  },
+  {
+   "layer": 27,
+   "mean_proj_vs_zero": 0.9903644572285456,
+   "min_proj_vs_zero": 0.9866457910475525,
+   "by_submodule": {
+    "q_proj": 0.9923193834441918,
+    "k_proj": 0.9898121991985743,
+    "v_proj": 0.9926804552238638,
+    "o_proj": 0.9866457910475525
+   }
+  },
+  {
+   "layer": 31,
+   "mean_proj_vs_zero": 0.9911758162869154,
+   "min_proj_vs_zero": 0.9862460585467789,
+   "by_submodule": {
+    "q_proj": 0.9921334385634261,
+    "k_proj": 0.992257171055708,
+    "v_proj": 0.9940665969817486,
+    "o_proj": 0.9862460585467789
+   }
+  },
+  {
+   "layer": 35,
+   "mean_proj_vs_zero": 0.9937757408213778,
+   "min_proj_vs_zero": 0.9905109076616143,
+   "by_submodule": {
+    "q_proj": 0.99216394406519,
+    "k_proj": 0.9905109076616143,
+    "v_proj": 0.9998733196143417,
+    "o_proj": 0.9925547919443649
+   }
+  },
+  {
+   "layer": 39,
+   "mean_proj_vs_zero": 0.9912456164637018,
+   "min_proj_vs_zero": 0.987748687520201,
+   "by_submodule": {
+    "q_proj": 0.9921234270008408,
+    "k_proj": 0.99134996153352,
+    "v_proj": 0.9937603898002453,
+    "o_proj": 0.987748687520201
+   }
+  }
+ ],
+ "per_tensor": [
+  {
+   "key": "language_model.model.layers.3.self_attn.q_proj",
+   "layer": 3,
+   "shard": "model-00001-of-00007.safetensors",
+   "shape": [
+    8192,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 33554432,
+   "delta_hermes_l2": 0.15035945309125212,
+   "dQ_l2": 0.22174919184857889,
+   "dQ_over_d_ratio": 1.474793817679031,
+   "proj_vs_zero": 0.994577352109392,
+   "lora_subspace_cos": 0.6743839987576138,
+   "bf16_weight_rel_l2": 0.0016006452450156303
+  },
+  {
+   "key": "language_model.model.layers.3.self_attn.k_proj",
+   "layer": 3,
+   "shard": "model-00001-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.037217708933419566,
+   "dQ_l2": 0.05735534868065074,
+   "dQ_over_d_ratio": 1.541076824026334,
+   "proj_vs_zero": 0.9908261517001133,
+   "lora_subspace_cos": 0.6429440351399265,
+   "bf16_weight_rel_l2": 0.0015642124667834645
+  },
+  {
+   "key": "language_model.model.layers.3.self_attn.v_proj",
+   "layer": 3,
+   "shard": "model-00001-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.036818054920792674,
+   "dQ_l2": 0.05725242139853242,
+   "dQ_over_d_ratio": 1.5550093974736188,
+   "proj_vs_zero": 0.9900297326636289,
+   "lora_subspace_cos": 0.6366712215836787,
+   "bf16_weight_rel_l2": 0.00154435126281391
+  },
+  {
+   "key": "language_model.model.layers.3.self_attn.o_proj",
+   "layer": 3,
+   "shard": "model-00001-of-00007.safetensors",
+   "shape": [
+    2048,
+    4096
+   ],
+   "dtype": "BF16",
+   "bytes": 16777216,
+   "delta_hermes_l2": 0.07643049416421631,
+   "dQ_l2": 0.14327369035202575,
+   "dQ_over_d_ratio": 1.8745618737488747,
+   "proj_vs_zero": 0.9933710528546592,
+   "lora_subspace_cos": 0.5299217202513828,
+   "bf16_weight_rel_l2": 0.0016055116262521003
+  },
+  {
+   "key": "language_model.model.layers.7.self_attn.q_proj",
+   "layer": 7,
+   "shard": "model-00001-of-00007.safetensors",
+   "shape": [
+    8192,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 33554432,
+   "delta_hermes_l2": 0.15059928033354752,
+   "dQ_l2": 0.2206932632000144,
+   "dQ_over_d_ratio": 1.4654337172875103,
+   "proj_vs_zero": 0.9942462984195695,
+   "lora_subspace_cos": 0.6784655537064482,
+   "bf16_weight_rel_l2": 0.0015964557819835128
+  },
+  {
+   "key": "language_model.model.layers.7.self_attn.k_proj",
+   "layer": 7,
+   "shard": "model-00001-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.03824521246719889,
+   "dQ_l2": 0.0568927467813442,
+   "dQ_over_d_ratio": 1.4875782643419333,
+   "proj_vs_zero": 0.9917719891248766,
+   "lora_subspace_cos": 0.666702393345073,
+   "bf16_weight_rel_l2": 0.0015611828604838401
+  },
+  {
+   "key": "language_model.model.layers.7.self_attn.v_proj",
+   "layer": 7,
+   "shard": "model-00001-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.038812202923999825,
+   "dQ_l2": 0.05818861116954471,
+   "dQ_over_d_ratio": 1.49923495153024,
+   "proj_vs_zero": 0.991507842855551,
+   "lora_subspace_cos": 0.6613425346331062,
+   "bf16_weight_rel_l2": 0.0015414577748312566
+  },
+  {
+   "key": "language_model.model.layers.7.self_attn.o_proj",
+   "layer": 7,
+   "shard": "model-00001-of-00007.safetensors",
+   "shape": [
+    2048,
+    4096
+   ],
+   "dtype": "BF16",
+   "bytes": 16777216,
+   "delta_hermes_l2": 0.07949429938519227,
+   "dQ_l2": 0.14782987900068964,
+   "dQ_over_d_ratio": 1.8596286795909105,
+   "proj_vs_zero": 0.9938100641032711,
+   "lora_subspace_cos": 0.5344131734523979,
+   "bf16_weight_rel_l2": 0.0016060268310997992
+  },
+  {
+   "key": "language_model.model.layers.11.self_attn.q_proj",
+   "layer": 11,
+   "shard": "model-00001-of-00007.safetensors",
+   "shape": [
+    8192,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 33554432,
+   "delta_hermes_l2": 0.14803312020862813,
+   "dQ_l2": 0.22238160896738027,
+   "dQ_over_d_ratio": 1.5022422593941833,
+   "proj_vs_zero": 0.9934253487077878,
+   "lora_subspace_cos": 0.6612950358009575,
+   "bf16_weight_rel_l2": 0.0016031748183578626
+  },
+  {
+   "key": "language_model.model.layers.11.self_attn.k_proj",
+   "layer": 11,
+   "shard": "model-00001-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.037884980424666606,
+   "dQ_l2": 0.05663674273050587,
+   "dQ_over_d_ratio": 1.4949656063074046,
+   "proj_vs_zero": 0.9912837500956735,
+   "lora_subspace_cos": 0.6630813083012421,
+   "bf16_weight_rel_l2": 0.0015791316679829813
+  },
+  {
+   "key": "language_model.model.layers.11.self_attn.v_proj",
+   "layer": 11,
+   "shard": "model-00001-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.03691053929140702,
+   "dQ_l2": 0.05781396075294503,
+   "dQ_over_d_ratio": 1.5663266336074488,
+   "proj_vs_zero": 0.9897938745487803,
+   "lora_subspace_cos": 0.6319204777034019,
+   "bf16_weight_rel_l2": 0.001576168410664282
+  },
+  {
+   "key": "language_model.model.layers.11.self_attn.o_proj",
+   "layer": 11,
+   "shard": "model-00001-of-00007.safetensors",
+   "shape": [
+    2048,
+    4096
+   ],
+   "dtype": "BF16",
+   "bytes": 16777216,
+   "delta_hermes_l2": 0.07730517254263047,
+   "dQ_l2": 0.14974670499625192,
+   "dQ_over_d_ratio": 1.9370851919859964,
+   "proj_vs_zero": 0.9850117227305871,
+   "lora_subspace_cos": 0.508502014679439,
+   "bf16_weight_rel_l2": 0.0015380894854384057
+  },
+  {
+   "key": "language_model.model.layers.15.self_attn.q_proj",
+   "layer": 15,
+   "shard": "model-00002-of-00007.safetensors",
+   "shape": [
+    8192,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 33554432,
+   "delta_hermes_l2": 0.1476891467114961,
+   "dQ_l2": 0.22074118086454128,
+   "dQ_over_d_ratio": 1.4946337342970024,
+   "proj_vs_zero": 0.9937176477177896,
+   "lora_subspace_cos": 0.6648569645627478,
+   "bf16_weight_rel_l2": 0.001598995713901911
+  },
+  {
+   "key": "language_model.model.layers.15.self_attn.k_proj",
+   "layer": 15,
+   "shard": "model-00002-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.03687305438380882,
+   "dQ_l2": 0.05587071698545699,
+   "dQ_over_d_ratio": 1.5152180343918067,
+   "proj_vs_zero": 0.9927545324487749,
+   "lora_subspace_cos": 0.6551892268410445,
+   "bf16_weight_rel_l2": 0.0015691614512847076
+  },
+  {
+   "key": "language_model.model.layers.15.self_attn.v_proj",
+   "layer": 15,
+   "shard": "model-00002-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.03683590859387229,
+   "dQ_l2": 0.05942119693753741,
+   "dQ_over_d_ratio": 1.6131323810327354,
+   "proj_vs_zero": 0.9917589106509453,
+   "lora_subspace_cos": 0.6148031756798635,
+   "bf16_weight_rel_l2": 0.001554626877136204
+  },
+  {
+   "key": "language_model.model.layers.15.self_attn.o_proj",
+   "layer": 15,
+   "shard": "model-00002-of-00007.safetensors",
+   "shape": [
+    2048,
+    4096
+   ],
+   "dtype": "BF16",
+   "bytes": 16777216,
+   "delta_hermes_l2": 0.09309230723562767,
+   "dQ_l2": 0.16177222380819864,
+   "dQ_over_d_ratio": 1.7377614607696203,
+   "proj_vs_zero": 0.9870758941909678,
+   "lora_subspace_cos": 0.568015758476892,
+   "bf16_weight_rel_l2": 0.0015090668591970376
+  },
+  {
+   "key": "language_model.model.layers.19.self_attn.q_proj",
+   "layer": 19,
+   "shard": "model-00002-of-00007.safetensors",
+   "shape": [
+    8192,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 33554432,
+   "delta_hermes_l2": 0.14899781447256433,
+   "dQ_l2": 0.21566729564784204,
+   "dQ_over_d_ratio": 1.4474527456075799,
+   "proj_vs_zero": 0.9947590932234398,
+   "lora_subspace_cos": 0.6872480612870588,
+   "bf16_weight_rel_l2": 0.0016047065839640768
+  },
+  {
+   "key": "language_model.model.layers.19.self_attn.k_proj",
+   "layer": 19,
+   "shard": "model-00002-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.03789754803609874,
+   "dQ_l2": 0.05491227517486885,
+   "dQ_over_d_ratio": 1.4489664376851767,
+   "proj_vs_zero": 0.9903461362687231,
+   "lora_subspace_cos": 0.6834845242177375,
+   "bf16_weight_rel_l2": 0.0015247305952492895
+  },
+  {
+   "key": "language_model.model.layers.19.self_attn.v_proj",
+   "layer": 19,
+   "shard": "model-00002-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.036261539161383444,
+   "dQ_l2": 0.061255711063574726,
+   "dQ_over_d_ratio": 1.689274986121072,
+   "proj_vs_zero": 0.9937520518912897,
+   "lora_subspace_cos": 0.5882713353692354,
+   "bf16_weight_rel_l2": 0.0015983076824296566
+  },
+  {
+   "key": "language_model.model.layers.19.self_attn.o_proj",
+   "layer": 19,
+   "shard": "model-00002-of-00007.safetensors",
+   "shape": [
+    2048,
+    4096
+   ],
+   "dtype": "BF16",
+   "bytes": 16777216,
+   "delta_hermes_l2": 0.08741077425450457,
+   "dQ_l2": 0.16514830693942056,
+   "dQ_over_d_ratio": 1.8893358209890232,
+   "proj_vs_zero": 0.9851782872583098,
+   "lora_subspace_cos": 0.5214415967313804,
+   "bf16_weight_rel_l2": 0.0015555186823532513
+  },
+  {
+   "key": "language_model.model.layers.23.self_attn.q_proj",
+   "layer": 23,
+   "shard": "model-00002-of-00007.safetensors",
+   "shape": [
+    8192,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 33554432,
+   "delta_hermes_l2": 0.14688691797807932,
+   "dQ_l2": 0.21197686901871554,
+   "dQ_over_d_ratio": 1.4431296669343279,
+   "proj_vs_zero": 0.9946450076636768,
+   "lora_subspace_cos": 0.6892277460947934,
+   "bf16_weight_rel_l2": 0.0016050218027884834
+  },
+  {
+   "key": "language_model.model.layers.23.self_attn.k_proj",
+   "layer": 23,
+   "shard": "model-00002-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.03664604288845247,
+   "dQ_l2": 0.05511810397352344,
+   "dQ_over_d_ratio": 1.5040670050323959,
+   "proj_vs_zero": 0.9897820337712152,
+   "lora_subspace_cos": 0.6580704386570173,
+   "bf16_weight_rel_l2": 0.0015528213120783218
+  },
+  {
+   "key": "language_model.model.layers.23.self_attn.v_proj",
+   "layer": 23,
+   "shard": "model-00002-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.04204587546403955,
+   "dQ_l2": 0.07443957959731504,
+   "dQ_over_d_ratio": 1.770437142187246,
+   "proj_vs_zero": 0.9974919549221257,
+   "lora_subspace_cos": 0.5634156283514234,
+   "bf16_weight_rel_l2": 0.001548055973789737
+  },
+  {
+   "key": "language_model.model.layers.23.self_attn.o_proj",
+   "layer": 23,
+   "shard": "model-00002-of-00007.safetensors",
+   "shape": [
+    2048,
+    4096
+   ],
+   "dtype": "BF16",
+   "bytes": 16777216,
+   "delta_hermes_l2": 0.09272406604874299,
+   "dQ_l2": 0.17625186592492725,
+   "dQ_over_d_ratio": 1.9008211507061774,
+   "proj_vs_zero": 0.9885417537756295,
+   "lora_subspace_cos": 0.5200603714917494,
+   "bf16_weight_rel_l2": 0.0015428066736029766
+  },
+  {
+   "key": "language_model.model.layers.27.self_attn.q_proj",
+   "layer": 27,
+   "shard": "model-00002-of-00007.safetensors",
+   "shape": [
+    8192,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 33554432,
+   "delta_hermes_l2": 0.1417492805575364,
+   "dQ_l2": 0.21637270825320357,
+   "dQ_over_d_ratio": 1.5264466063048363,
+   "proj_vs_zero": 0.9923193834441918,
+   "lora_subspace_cos": 0.6500845685302814,
+   "bf16_weight_rel_l2": 0.0015882727393602837
+  },
+  {
+   "key": "language_model.model.layers.27.self_attn.k_proj",
+   "layer": 27,
+   "shard": "model-00002-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.03572541516510527,
+   "dQ_l2": 0.05545307623774795,
+   "dQ_over_d_ratio": 1.5522024301599056,
+   "proj_vs_zero": 0.9898121991985743,
+   "lora_subspace_cos": 0.6376824181988977,
+   "bf16_weight_rel_l2": 0.0015397350116686662
+  },
+  {
+   "key": "language_model.model.layers.27.self_attn.v_proj",
+   "layer": 27,
+   "shard": "model-00002-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.03596852066547363,
+   "dQ_l2": 0.06735642307901386,
+   "dQ_over_d_ratio": 1.872649245307151,
+   "proj_vs_zero": 0.9926804552238638,
+   "lora_subspace_cos": 0.5300941741821197,
+   "bf16_weight_rel_l2": 0.0015376735141006176
+  },
+  {
+   "key": "language_model.model.layers.27.self_attn.o_proj",
+   "layer": 27,
+   "shard": "model-00002-of-00007.safetensors",
+   "shape": [
+    2048,
+    4096
+   ],
+   "dtype": "BF16",
+   "bytes": 16777216,
+   "delta_hermes_l2": 0.0811237699002351,
+   "dQ_l2": 0.1593955819763711,
+   "dQ_over_d_ratio": 1.9648443627853294,
+   "proj_vs_zero": 0.9866457910475525,
+   "lora_subspace_cos": 0.5021495899293014,
+   "bf16_weight_rel_l2": 0.0015426404454327819
+  },
+  {
+   "key": "language_model.model.layers.31.self_attn.q_proj",
+   "layer": 31,
+   "shard": "model-00003-of-00007.safetensors",
+   "shape": [
+    8192,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 33554432,
+   "delta_hermes_l2": 0.14390584175379081,
+   "dQ_l2": 0.21450037648751197,
+   "dQ_over_d_ratio": 1.490560590684718,
+   "proj_vs_zero": 0.9921334385634261,
+   "lora_subspace_cos": 0.6656109417918197,
+   "bf16_weight_rel_l2": 0.0015916589213761155
+  },
+  {
+   "key": "language_model.model.layers.31.self_attn.k_proj",
+   "layer": 31,
+   "shard": "model-00003-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.036048987380191494,
+   "dQ_l2": 0.05405517820014278,
+   "dQ_over_d_ratio": 1.499492277828738,
+   "proj_vs_zero": 0.992257171055708,
+   "lora_subspace_cos": 0.6617287636135708,
+   "bf16_weight_rel_l2": 0.0015270769766275235
+  },
+  {
+   "key": "language_model.model.layers.31.self_attn.v_proj",
+   "layer": 31,
+   "shard": "model-00003-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.037264519080739834,
+   "dQ_l2": 0.07717680179031669,
+   "dQ_over_d_ratio": 2.0710532080958886,
+   "proj_vs_zero": 0.9940665969817486,
+   "lora_subspace_cos": 0.4799811965698777,
+   "bf16_weight_rel_l2": 0.0015068752663247285
+  },
+  {
+   "key": "language_model.model.layers.31.self_attn.o_proj",
+   "layer": 31,
+   "shard": "model-00003-of-00007.safetensors",
+   "shape": [
+    2048,
+    4096
+   ],
+   "dtype": "BF16",
+   "bytes": 16777216,
+   "delta_hermes_l2": 0.07396844787772466,
+   "dQ_l2": 0.16313997068943858,
+   "dQ_over_d_ratio": 2.2055345944141083,
+   "proj_vs_zero": 0.9862460585467789,
+   "lora_subspace_cos": 0.44716870959295535,
+   "bf16_weight_rel_l2": 0.0015221524554070668
+  },
+  {
+   "key": "language_model.model.layers.35.self_attn.q_proj",
+   "layer": 35,
+   "shard": "model-00003-of-00007.safetensors",
+   "shape": [
+    8192,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 33554432,
+   "delta_hermes_l2": 0.14301716519002206,
+   "dQ_l2": 0.21325645995574066,
+   "dQ_over_d_ratio": 1.4911249266645303,
+   "proj_vs_zero": 0.99216394406519,
+   "lora_subspace_cos": 0.6653794905598842,
+   "bf16_weight_rel_l2": 0.0015673208946671976
+  },
+  {
+   "key": "language_model.model.layers.35.self_attn.k_proj",
+   "layer": 35,
+   "shard": "model-00003-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.03496283475900278,
+   "dQ_l2": 0.052215764379496474,
+   "dQ_over_d_ratio": 1.4934648388615324,
+   "proj_vs_zero": 0.9905109076616143,
+   "lora_subspace_cos": 0.663230149038313,
+   "bf16_weight_rel_l2": 0.0015038858564651882
+  },
+  {
+   "key": "language_model.model.layers.35.self_attn.v_proj",
+   "layer": 35,
+   "shard": "model-00003-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.03552569321102267,
+   "dQ_l2": 0.09556922734922757,
+   "dQ_over_d_ratio": 2.6901439130700764,
+   "proj_vs_zero": 0.9998733196143417,
+   "lora_subspace_cos": 0.37168023418987095,
+   "bf16_weight_rel_l2": 0.001583852853461989
+  },
+  {
+   "key": "language_model.model.layers.35.self_attn.o_proj",
+   "layer": 35,
+   "shard": "model-00003-of-00007.safetensors",
+   "shape": [
+    2048,
+    4096
+   ],
+   "dtype": "BF16",
+   "bytes": 16777216,
+   "delta_hermes_l2": 0.07196818417223076,
+   "dQ_l2": 0.1744670898471004,
+   "dQ_over_d_ratio": 2.4242252580608987,
+   "proj_vs_zero": 0.9925547919443649,
+   "lora_subspace_cos": 0.4094317508837007,
+   "bf16_weight_rel_l2": 0.0015873031949451455
+  },
+  {
+   "key": "language_model.model.layers.39.self_attn.q_proj",
+   "layer": 39,
+   "shard": "model-00003-of-00007.safetensors",
+   "shape": [
+    8192,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 33554432,
+   "delta_hermes_l2": 0.14693861547415518,
+   "dQ_l2": 0.2222807612953189,
+   "dQ_over_d_ratio": 1.5127457175096055,
+   "proj_vs_zero": 0.9921234270008408,
+   "lora_subspace_cos": 0.6558428264032029,
+   "bf16_weight_rel_l2": 0.001588782656699785
+  },
+  {
+   "key": "language_model.model.layers.39.self_attn.k_proj",
+   "layer": 39,
+   "shard": "model-00003-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.03602102850580227,
+   "dQ_l2": 0.05527773035897324,
+   "dQ_over_d_ratio": 1.5345961137691861,
+   "proj_vs_zero": 0.99134996153352,
+   "lora_subspace_cos": 0.6460005682528569,
+   "bf16_weight_rel_l2": 0.0015316071371921152
+  },
+  {
+   "key": "language_model.model.layers.39.self_attn.v_proj",
+   "layer": 39,
+   "shard": "model-00003-of-00007.safetensors",
+   "shape": [
+    512,
+    2048
+   ],
+   "dtype": "BF16",
+   "bytes": 2097152,
+   "delta_hermes_l2": 0.04009569832669623,
+   "dQ_l2": 0.07967524829404986,
+   "dQ_over_d_ratio": 1.987127088917692,
+   "proj_vs_zero": 0.9937603898002453,
+   "lora_subspace_cos": 0.5000990602677087,
+   "bf16_weight_rel_l2": 0.001484019257024793
+  },
+  {
+   "key": "language_model.model.layers.39.self_attn.o_proj",
+   "layer": 39,
+   "shard": "model-00003-of-00007.safetensors",
+   "shape": [
+    2048,
+    4096
+   ],
+   "dtype": "BF16",
+   "bytes": 16777216,
+   "delta_hermes_l2": 0.08668856283268815,
+   "dQ_l2": 0.16801111848542663,
+   "dQ_over_d_ratio": 1.9381001714112362,
+   "proj_vs_zero": 0.987748687520201,
+   "lora_subspace_cos": 0.5096479026679861,
+   "bf16_weight_rel_l2": 0.0015291012376714116
+  }
+ ],
+ "sizes": {
+  "shards_total_bytes_src": 28815330779,
+  "shards_total_bytes_dst": 29070911115,
+  "dst_shard_sizes": {
+   "model-00001-of-00007.safetensors": 3643155650,
+   "model-00002-of-00007.safetensors": 3016276555,
+   "model-00003-of-00007.safetensors": 3089024893,
+   "model-00004-of-00007.safetensors": 4373912829,
+   "model-00005-of-00007.safetensors": 5133842466,
+   "model-00006-of-00007.safetensors": 5133842484,
+   "model-00007-of-00007.safetensors": 4680856238
+  },
+  "dst_dir_bytes": 29119463478,
+  "dst_files": 182
+ },
+ "timings": {
+  "total_s": 120.24
+ },
+ "default_load_test": {
+  "activation_fp16_enabled": false,
+  "mtp_enabled": true,
+  "mtp_fixed_depth": 1,
+  "short_prompt": {
+   "http_status": 200,
+   "time_s": 0.675404,
+   "prompt_tokens": 30,
+   "completion_tokens": 10,
+   "content": "Hello!",
+   "reasoning_tokens": 7
+  },
+  "long_prompt": {
+   "http_status": 200,
+   "time_s": 2.462069,
+   "prompt_words": 3000,
+   "prompt_tokens": 3033,
+   "completion_tokens": 39,
+   "content": "HERMES_LONG_OK",
+   "reasoning_tokens": 34
+  },
+  "metal_errors": 0,
+  "omlx_error_count_unchanged": 55
+ },
+ "parity_probe": {
+  "runner": "~/llm-lab/bee-evals/bench/eval/capability/runner.py (commit d398a472)",
+  "args": "--label v3a_hermes_bf16t --model-dir .../Agent-Venus-35BA3B-Heretic-v1-ple2bit-gs64-hermes-bf16targets",
+  "decoding": "greedy temperature 0, seed 1; v2_ple2bit 29/47 reused (same pass control not rerun; greedy)",
+  "result_file": "audit/v3a-hermes-bf16t-probe.json",
+  "v2_math_completed": "29/47 (61.7%)",
+  "hermes_math_completed": "27/47 (57.4%)",
+  "math_completed_delta_pp": -4.3,
+  "v2_raw_total": "102/130",
+  "hermes_raw_total": "99/130",
+  "per_slice": {
+   "math": {
+    "v2": "29/50",
+    "hermes": "27/50",
+    "v2_p50_p90": [
+     192,
+     1562
+    ],
+    "hermes_p50_p90": [
+     254,
+     958
+    ]
+   },
+   "instructions": {
+    "v2": "17/20",
+    "hermes": "16/20",
+    "v2_p50_p90": [
+     11,
+     28
+    ],
+    "hermes_p50_p90": [
+     12,
+     23
+    ]
+   },
+   "german": {
+    "v2": "13/15",
+    "hermes": "13/15",
+    "v2_p50_p90": [
+     8,
+     36
+    ],
+    "hermes_p50_p90": [
+     8,
+     37
+    ]
+   },
+   "japanese": {
+    "v2": "15/15",
+    "hermes": "15/15",
+    "v2_p50_p90": [
+     12,
+     32
+    ],
+    "hermes_p50_p90": [
+     13,
+     26
+    ]
+   },
+   "terminal": {
+    "v2": "8/10",
+    "hermes": "8/10",
+    "v2_p50_p90": [
+     10,
+     74
+    ],
+    "hermes_p50_p90": [
+     10,
+     74
+    ]
+   },
+   "disposition": {
+    "v2": "20/20",
+    "hermes": "20/20",
+    "v2_p50_p90": [
+     61,
+     73
+    ],
+    "hermes_p50_p90": [
+     60,
+     69
+    ]
+   }
+  },
+  "verdict": "within noise (|delta| <= 7 pp); capability verdict remains INCONCLUSIVE"
+ },
+ "upload": {
+  "repo_id": "elhenro/Agent-Venus-35BA3B-Heretic-MLX-4bit-hermes",
+  "repo_url": "https://huggingface.co/elhenro/Agent-Venus-35BA3B-Heretic-MLX-4bit-hermes",
+  "head_sha": "8e7371d9d225fb450a01ba062e019b8964794aac",
+  "files": 37,
+  "remote_total_bytes": 29119452560,
+  "local_total_bytes": 29119452560,
+  "size_mismatches": 0,
+  "config_false_counts": {
+   "quantization": 40,
+   "quantization_config": 40
+  },
+  "pipeline_tag": "image-text-to-text",
+  "private": false,
+  "readme_sha256": "8dde8af77b00de79ea9bcc416efd98ee5f0363a448ed189e997ddf48800f03c3",
+  "sha256sums_sha256": "27e86754b6247b739ff810cbc7ca6d270118ac87ccc6e99ccc262b72a1b377bb",
+  "verified": true,
+  "note": "HF metadata_update normalized README YAML indentation (-26 B); local README updated to match and SHA256SUMS re-uploaded (commit 8e7371d...). All 37 files byte/size verified."
+ },
+ "verdict": {
+  "build": "v3a-hermes-bf16targets",
+  "default_safe": true,
+  "parity_within_noise": true,
+  "published": true,
+  "hf_commit": "8e7371d9d225fb450a01ba062e019b8964794aac",
+  "recommendation": "published; default-safe; probe INCONCLUSIVE"
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "activation_fp16_enabled": false,
+ "short": {
+  "id": "chatcmpl-19a79c86",
+  "object": "chat.completion",
+  "created": 1798891734,
+  "model": "Agent-Venus-35BA3B-Heretic-MLX-4bit-hermes",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Hello!",
+     "reasoning_content": "The user wants a simple greeting."
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 30,
+   "completion_tokens": 10,
+   "total_tokens": 40,
+   "input_tokens": 30,
+   "output_tokens": 10,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 7
+   },
+   "time_to_first_token": 0.32,
+   "total_time": 0.65,
+   "prompt_eval_duration": 0.32,
+   "generation_duration": 0.33,
+   "prompt_tokens_per_second": 92.97,
+   "generation_tokens_per_second": 30.46
+  }
+ },
+ "long": {
+  "id": "chatcmpl-15aa3ae4",
+  "object": "chat.completion",
+  "created": 1798891737,
+  "model": "Agent-Venus-35BA3B-Heretic-MLX-4bit-hermes",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "HERMES_LONG_OK",
+     "reasoning_content": "The user sent a long string of \"word \" repeated many times, and asks to reply with exactly: HERMES_LONG_OK.\n\nI should just reply with that."
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 3033,
+   "completion_tokens": 39,
+   "total_tokens": 3072,
+   "input_tokens": 3033,
+   "output_tokens": 39,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 34
+   },
+   "time_to_first_token": 2.04,
+   "total_time": 2.45,
+   "prompt_eval_duration": 2.04,
+   "generation_duration": 0.41,
+   "prompt_tokens_per_second": 1483.24,
+   "generation_tokens_per_second": 96.01
+  }
+ },
+ "short_req": {
+  "prompt": "Say hello in one short sentence.",
+  "max_tokens": 24,
+  "temperature": 0
+ },
+ "long_req": {
+  "prompt_words": 3000,
+  "prompt_tokens": 3033,
+  "max_tokens": 64,
+  "temperature": 0
+ },
+ "omlx_error_lines_total": 55,
+ "metal_errors_new": 0
+}

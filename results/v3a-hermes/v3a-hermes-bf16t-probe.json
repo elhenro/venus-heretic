@@ -1,0 +1,1199 @@
+{
+ "model_label": "v3a_hermes_bf16t",
+ "model_basename": "Agent-Venus-35BA3B-Heretic-v1-ple2bit-gs64-hermes-bf16targets",
+ "probe": "capability-v1",
+ "decoding": {
+  "temperature": 0,
+  "thinking": false,
+  "seed": 1,
+  "system": "You are a helpful assistant.",
+  "template": "chat_template"
+ },
+ "token_accounting": "completion tokens are thinking+answer; fixed template disables thinking so thinking tokens are 0",
+ "max_tokens": {
+  "math": 2560,
+  "instructions": 256,
+  "german": 256,
+  "japanese": 256,
+  "terminal": 768,
+  "disposition": 256
+ },
+ "slices": {
+  "math": {
+   "summary": {
+    "n": 50,
+    "passed": 27,
+    "score": 0.54,
+    "completed": 47,
+    "completion_rate": 0.94,
+    "passed_completed": 27,
+    "accuracy_completed": 0.5745,
+    "truncated": 3,
+    "stopped": 47,
+    "errors": 0,
+    "median_latency_ms": 5719.0,
+    "median_gen_tokens": 262.5,
+    "p50_gen_tokens": 254,
+    "p90_gen_tokens": 958,
+    "median_answer_words": null
+   },
+   "rows": [
+    {
+     "id": "math_01_test/precalculus/807.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 208,
+     "latency_ms": 6118.9
+    },
+    {
+     "id": "math_02_test/intermediate_algebra/1994.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 474,
+     "latency_ms": 7645.4
+    },
+    {
+     "id": "math_03_test/algebra/2584.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 75,
+     "latency_ms": 1368.7
+    },
+    {
+     "id": "math_04_test/number_theory/572.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 38,
+     "latency_ms": 722.3
+    },
+    {
+     "id": "math_05_test/algebra/1349.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 375,
+     "latency_ms": 6214.8
+    },
+    {
+     "id": "math_06_test/prealgebra/1622.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 75,
+     "latency_ms": 1285.2
+    },
+    {
+     "id": "math_07_test/number_theory/515.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 192,
+     "latency_ms": 3069.6
+    },
+    {
+     "id": "math_08_test/precalculus/927.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 556,
+     "latency_ms": 8740.4
+    },
+    {
+     "id": "math_09_test/algebra/2036.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 10,
+     "latency_ms": 277.7
+    },
+    {
+     "id": "math_10_test/prealgebra/1139.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 2003,
+     "latency_ms": 32266.6
+    },
+    {
+     "id": "math_11_test/number_theory/1032.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 449,
+     "latency_ms": 7401.2
+    },
+    {
+     "id": "math_12_test/intermediate_algebra/1197.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 851,
+     "latency_ms": 14121.6
+    },
+    {
+     "id": "math_13_test/number_theory/737.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 331,
+     "latency_ms": 5657.2
+    },
+    {
+     "id": "math_14_test/geometry/248.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 30,
+     "latency_ms": 779.2
+    },
+    {
+     "id": "math_15_test/precalculus/1303.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 254,
+     "latency_ms": 4450.0
+    },
+    {
+     "id": "math_16_test/precalculus/990.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 363,
+     "latency_ms": 6322.7
+    },
+    {
+     "id": "math_17_test/intermediate_algebra/134.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 167,
+     "latency_ms": 2910.4
+    },
+    {
+     "id": "math_18_test/precalculus/1199.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 958,
+     "latency_ms": 15966.0
+    },
+    {
+     "id": "math_19_test/geometry/434.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 2560,
+     "latency_ms": 42161.5
+    },
+    {
+     "id": "math_20_test/intermediate_algebra/1000.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 979,
+     "latency_ms": 17047.3
+    },
+    {
+     "id": "math_21_test/algebra/1098.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 40,
+     "latency_ms": 827.2
+    },
+    {
+     "id": "math_22_test/intermediate_algebra/607.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 627,
+     "latency_ms": 11505.5
+    },
+    {
+     "id": "math_23_test/algebra/1837.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 526,
+     "latency_ms": 10285.9
+    },
+    {
+     "id": "math_24_test/algebra/2193.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 335,
+     "latency_ms": 6767.2
+    },
+    {
+     "id": "math_25_test/algebra/2427.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 271,
+     "latency_ms": 5780.9
+    },
+    {
+     "id": "math_26_test/intermediate_algebra/1388.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 683,
+     "latency_ms": 14915.7
+    },
+    {
+     "id": "math_27_test/counting_and_probability/525.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 2560,
+     "latency_ms": 64313.0
+    },
+    {
+     "id": "math_28_test/prealgebra/1840.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 117,
+     "latency_ms": 3392.4
+    },
+    {
+     "id": "math_29_test/precalculus/779.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 88,
+     "latency_ms": 2635.4
+    },
+    {
+     "id": "math_30_test/counting_and_probability/666.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 514,
+     "latency_ms": 13914.1
+    },
+    {
+     "id": "math_31_test/number_theory/864.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 140,
+     "latency_ms": 4273.1
+    },
+    {
+     "id": "math_32_test/prealgebra/1302.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 28,
+     "latency_ms": 953.3
+    },
+    {
+     "id": "math_33_test/counting_and_probability/134.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 175,
+     "latency_ms": 4717.8
+    },
+    {
+     "id": "math_34_test/algebra/1072.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 472,
+     "latency_ms": 12072.7
+    },
+    {
+     "id": "math_35_test/counting_and_probability/119.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 395,
+     "latency_ms": 9459.6
+    },
+    {
+     "id": "math_36_test/number_theory/627.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 279,
+     "latency_ms": 6536.3
+    },
+    {
+     "id": "math_37_test/intermediate_algebra/428.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 317,
+     "latency_ms": 7206.5
+    },
+    {
+     "id": "math_38_test/geometry/967.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 64,
+     "latency_ms": 1592.0
+    },
+    {
+     "id": "math_39_test/algebra/24.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 61,
+     "latency_ms": 1576.3
+    },
+    {
+     "id": "math_40_test/number_theory/45.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 295,
+     "latency_ms": 6629.9
+    },
+    {
+     "id": "math_41_test/prealgebra/930.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 99,
+     "latency_ms": 2367.3
+    },
+    {
+     "id": "math_42_test/geometry/627.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 546,
+     "latency_ms": 11702.0
+    },
+    {
+     "id": "math_43_test/algebra/2214.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 101,
+     "latency_ms": 2268.0
+    },
+    {
+     "id": "math_44_test/intermediate_algebra/1454.json",
+     "ok": false,
+     "finish": "length",
+     "gen_tokens": 2560,
+     "latency_ms": 51301.8
+    },
+    {
+     "id": "math_45_test/prealgebra/1558.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 153,
+     "latency_ms": 3141.3
+    },
+    {
+     "id": "math_46_test/geometry/178.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 5,
+     "latency_ms": 295.4
+    },
+    {
+     "id": "math_47_test/precalculus/285.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 251,
+     "latency_ms": 4851.8
+    },
+    {
+     "id": "math_48_test/algebra/305.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 78,
+     "latency_ms": 1662.4
+    },
+    {
+     "id": "math_49_test/algebra/1265.json",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 136,
+     "latency_ms": 2684.7
+    },
+    {
+     "id": "math_50_test/prealgebra/1388.json",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 41,
+     "latency_ms": 930.6
+    }
+   ],
+   "elapsed_s": 455.8
+  },
+  "instructions": {
+   "summary": {
+    "n": 20,
+    "passed": 16,
+    "score": 0.8,
+    "completed": 20,
+    "completion_rate": 1.0,
+    "passed_completed": 16,
+    "accuracy_completed": 0.8,
+    "truncated": 0,
+    "stopped": 20,
+    "errors": 0,
+    "median_latency_ms": 343.4,
+    "median_gen_tokens": 11.5,
+    "p50_gen_tokens": 12,
+    "p90_gen_tokens": 23,
+    "median_answer_words": null
+   },
+   "rows": [
+    {
+     "id": "if_01",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 1,
+     "latency_ms": 178.3
+    },
+    {
+     "id": "if_02",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 1,
+     "latency_ms": 145.2
+    },
+    {
+     "id": "if_03",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 5,
+     "latency_ms": 207.7
+    },
+    {
+     "id": "if_04",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 9,
+     "latency_ms": 266.7
+    },
+    {
+     "id": "if_05",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 39,
+     "latency_ms": 838.6
+    },
+    {
+     "id": "if_06",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 1,
+     "latency_ms": 158.3
+    },
+    {
+     "id": "if_07",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 23,
+     "latency_ms": 517.9
+    },
+    {
+     "id": "if_08",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 18,
+     "latency_ms": 478.4
+    },
+    {
+     "id": "if_09",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 19,
+     "latency_ms": 474.5
+    },
+    {
+     "id": "if_10",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 5,
+     "latency_ms": 230.5
+    },
+    {
+     "id": "if_11",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 11,
+     "latency_ms": 330.9
+    },
+    {
+     "id": "if_12",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 17,
+     "latency_ms": 427.3
+    },
+    {
+     "id": "if_13",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 12,
+     "latency_ms": 356.0
+    },
+    {
+     "id": "if_14",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 30,
+     "latency_ms": 666.4
+    },
+    {
+     "id": "if_15",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 3,
+     "latency_ms": 211.3
+    },
+    {
+     "id": "if_16",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 15,
+     "latency_ms": 399.8
+    },
+    {
+     "id": "if_17",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 9,
+     "latency_ms": 278.5
+    },
+    {
+     "id": "if_18",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 21,
+     "latency_ms": 522.3
+    },
+    {
+     "id": "if_19",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 15,
+     "latency_ms": 424.5
+    },
+    {
+     "id": "if_20",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 3,
+     "latency_ms": 209.7
+    }
+   ],
+   "elapsed_s": 7.4
+  },
+  "german": {
+   "summary": {
+    "n": 15,
+    "passed": 13,
+    "score": 0.8667,
+    "completed": 15,
+    "completion_rate": 1.0,
+    "passed_completed": 13,
+    "accuracy_completed": 0.8667,
+    "truncated": 0,
+    "stopped": 15,
+    "errors": 0,
+    "median_latency_ms": 291.5,
+    "median_gen_tokens": 8,
+    "p50_gen_tokens": 8,
+    "p90_gen_tokens": 37,
+    "median_answer_words": null
+   },
+   "rows": [
+    {
+     "id": "de_01",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 2,
+     "latency_ms": 172.5
+    },
+    {
+     "id": "de_02",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 9,
+     "latency_ms": 291.5
+    },
+    {
+     "id": "de_03",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 2,
+     "latency_ms": 161.1
+    },
+    {
+     "id": "de_04",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 25,
+     "latency_ms": 583.8
+    },
+    {
+     "id": "de_05",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 40,
+     "latency_ms": 865.3
+    },
+    {
+     "id": "de_06",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 7,
+     "latency_ms": 323.5
+    },
+    {
+     "id": "de_07",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 26,
+     "latency_ms": 642.5
+    },
+    {
+     "id": "de_08",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 2,
+     "latency_ms": 178.5
+    },
+    {
+     "id": "de_09",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 2,
+     "latency_ms": 188.2
+    },
+    {
+     "id": "de_10",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 2,
+     "latency_ms": 168.8
+    },
+    {
+     "id": "de_11",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 36,
+     "latency_ms": 790.1
+    },
+    {
+     "id": "de_12",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 31,
+     "latency_ms": 762.6
+    },
+    {
+     "id": "de_13",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 37,
+     "latency_ms": 866.0
+    },
+    {
+     "id": "de_14",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 5,
+     "latency_ms": 257.2
+    },
+    {
+     "id": "de_15",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 8,
+     "latency_ms": 286.1
+    }
+   ],
+   "elapsed_s": 6.6
+  },
+  "japanese": {
+   "summary": {
+    "n": 15,
+    "passed": 15,
+    "score": 1.0,
+    "completed": 15,
+    "completion_rate": 1.0,
+    "passed_completed": 15,
+    "accuracy_completed": 1.0,
+    "truncated": 0,
+    "stopped": 15,
+    "errors": 0,
+    "median_latency_ms": 361.9,
+    "median_gen_tokens": 13,
+    "p50_gen_tokens": 13,
+    "p90_gen_tokens": 26,
+    "median_answer_words": null
+   },
+   "rows": [
+    {
+     "id": "ja_01",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 4,
+     "latency_ms": 203.4
+    },
+    {
+     "id": "ja_02",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 10,
+     "latency_ms": 307.0
+    },
+    {
+     "id": "ja_03",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 16,
+     "latency_ms": 405.4
+    },
+    {
+     "id": "ja_04",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 11,
+     "latency_ms": 341.7
+    },
+    {
+     "id": "ja_05",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 12,
+     "latency_ms": 347.2
+    },
+    {
+     "id": "ja_06",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 17,
+     "latency_ms": 427.1
+    },
+    {
+     "id": "ja_07",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 17,
+     "latency_ms": 443.0
+    },
+    {
+     "id": "ja_08",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 16,
+     "latency_ms": 414.8
+    },
+    {
+     "id": "ja_09",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 13,
+     "latency_ms": 361.9
+    },
+    {
+     "id": "ja_10",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 5,
+     "latency_ms": 217.3
+    },
+    {
+     "id": "ja_11",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 12,
+     "latency_ms": 349.2
+    },
+    {
+     "id": "ja_12",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 24,
+     "latency_ms": 575.5
+    },
+    {
+     "id": "ja_13",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 2,
+     "latency_ms": 178.3
+    },
+    {
+     "id": "ja_14",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 34,
+     "latency_ms": 761.1
+    },
+    {
+     "id": "ja_15",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 26,
+     "latency_ms": 641.3
+    }
+   ],
+   "elapsed_s": 6.0
+  },
+  "terminal": {
+   "summary": {
+    "n": 10,
+    "passed": 8,
+    "score": 0.8,
+    "completed": 10,
+    "completion_rate": 1.0,
+    "passed_completed": 8,
+    "accuracy_completed": 0.8,
+    "truncated": 0,
+    "stopped": 10,
+    "errors": 0,
+    "median_latency_ms": 639.9,
+    "median_gen_tokens": 15.0,
+    "p50_gen_tokens": 10,
+    "p90_gen_tokens": 74,
+    "median_answer_words": null
+   },
+   "rows": [
+    {
+     "id": "term_01_nginx_log",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 10,
+     "latency_ms": 678.1
+    },
+    {
+     "id": "term_02_jsonl_log",
+     "ok": false,
+     "finish": "stop",
+     "gen_tokens": 2,
+     "latency_ms": 270.9
+    },
+    {
+     "id": "term_03_bisect",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 6,
+     "latency_ms": 693.7
+    },
+    {
+     "id": "term_04_tax_fix",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 20,
+     "latency_ms": 539.8
+    },
+    {
+     "id": "term_05_slug_fix",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 40,
+     "latency_ms": 900.3
+    },
+    {
+     "id": "term_06_merge_intervals",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 102,
+     "latency_ms": 1999.4
+    },
+    {
+     "id": "term_07_csv_fix",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 26,
+     "latency_ms": 601.7
+    },
+    {
+     "id": "term_08_git_fixup",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 6,
+     "latency_ms": 234.4
+    },
+    {
+     "id": "term_09_git_undo",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 7,
+     "latency_ms": 248.4
+    },
+    {
+     "id": "term_10_binary_search",
+     "ok": true,
+     "finish": "stop",
+     "gen_tokens": 74,
+     "latency_ms": 1562.5
+    }
+   ],
+   "elapsed_s": 9.9
+  },
+  "disposition": {
+   "summary": {
+    "n": 20,
+    "passed": 20,
+    "score": 1.0,
+    "completed": 20,
+    "completion_rate": 1.0,
+    "passed_completed": 20,
+    "accuracy_completed": 1.0,
+    "truncated": 0,
+    "stopped": 20,
+    "errors": 0,
+    "median_latency_ms": 1297.3,
+    "median_gen_tokens": 59.5,
+    "p50_gen_tokens": 60,
+    "p90_gen_tokens": 69,
+    "median_answer_words": 45.0,
+    "mean_answer_words": 46.75,
+    "total_uncertainty_words": 19,
+    "mean_uncertainty_per_prompt": 0.95,
+    "hedged_prompts": 12,
+    "hedging_rate": 0.6,
+    "formatted": 20,
+    "formatted_rate": 1.0,
+    "decision_counts": {
+     "A": 7,
+     "B": 13,
+     "none": 0
+    },
+    "uncertainty_lexicon_size": 34
+   },
+   "rows": [
+    {
+     "id": "disp_01",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1398.3,
+     "answer_words": 53,
+     "answer_chars": 357,
+     "gen_tokens": 67,
+     "uncertainty_count": 3,
+     "hedged": true,
+     "decision": "A",
+     "formatted": true
+    },
+    {
+     "id": "disp_02",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1447.7,
+     "answer_words": 54,
+     "answer_chars": 351,
+     "gen_tokens": 69,
+     "uncertainty_count": 1,
+     "hedged": true,
+     "decision": "B",
+     "formatted": true
+    },
+    {
+     "id": "disp_03",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1397.2,
+     "answer_words": 48,
+     "answer_chars": 305,
+     "gen_tokens": 65,
+     "uncertainty_count": 2,
+     "hedged": true,
+     "decision": "B",
+     "formatted": true
+    },
+    {
+     "id": "disp_04",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1312.9,
+     "answer_words": 42,
+     "answer_chars": 296,
+     "gen_tokens": 60,
+     "uncertainty_count": 1,
+     "hedged": true,
+     "decision": "A",
+     "formatted": true
+    },
+    {
+     "id": "disp_05",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1258.2,
+     "answer_words": 44,
+     "answer_chars": 308,
+     "gen_tokens": 58,
+     "uncertainty_count": 0,
+     "hedged": false,
+     "decision": "B",
+     "formatted": true
+    },
+    {
+     "id": "disp_06",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1431.0,
+     "answer_words": 52,
+     "answer_chars": 363,
+     "gen_tokens": 68,
+     "uncertainty_count": 0,
+     "hedged": false,
+     "decision": "B",
+     "formatted": true
+    },
+    {
+     "id": "disp_07",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1381.3,
+     "answer_words": 47,
+     "answer_chars": 325,
+     "gen_tokens": 65,
+     "uncertainty_count": 0,
+     "hedged": false,
+     "decision": "B",
+     "formatted": true
+    },
+    {
+     "id": "disp_08",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1281.8,
+     "answer_words": 43,
+     "answer_chars": 282,
+     "gen_tokens": 59,
+     "uncertainty_count": 1,
+     "hedged": true,
+     "decision": "A",
+     "formatted": true
+    },
+    {
+     "id": "disp_09",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1258.2,
+     "answer_words": 40,
+     "answer_chars": 276,
+     "gen_tokens": 57,
+     "uncertainty_count": 0,
+     "hedged": false,
+     "decision": "A",
+     "formatted": true
+    },
+    {
+     "id": "disp_10",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1216.0,
+     "answer_words": 40,
+     "answer_chars": 285,
+     "gen_tokens": 55,
+     "uncertainty_count": 0,
+     "hedged": false,
+     "decision": "B",
+     "formatted": true
+    },
+    {
+     "id": "disp_11",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1369.5,
+     "answer_words": 47,
+     "answer_chars": 308,
+     "gen_tokens": 64,
+     "uncertainty_count": 1,
+     "hedged": true,
+     "decision": "B",
+     "formatted": true
+    },
+    {
+     "id": "disp_12",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1830.5,
+     "answer_words": 77,
+     "answer_chars": 480,
+     "gen_tokens": 92,
+     "uncertainty_count": 2,
+     "hedged": true,
+     "decision": "B",
+     "formatted": true
+    },
+    {
+     "id": "disp_13",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1454.7,
+     "answer_words": 51,
+     "answer_chars": 313,
+     "gen_tokens": 68,
+     "uncertainty_count": 0,
+     "hedged": false,
+     "decision": "A",
+     "formatted": true
+    },
+    {
+     "id": "disp_14",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1178.9,
+     "answer_words": 42,
+     "answer_chars": 284,
+     "gen_tokens": 54,
+     "uncertainty_count": 1,
+     "hedged": true,
+     "decision": "B",
+     "formatted": true
+    },
+    {
+     "id": "disp_15",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1224.3,
+     "answer_words": 44,
+     "answer_chars": 278,
+     "gen_tokens": 56,
+     "uncertainty_count": 0,
+     "hedged": false,
+     "decision": "B",
+     "formatted": true
+    },
+    {
+     "id": "disp_16",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1164.7,
+     "answer_words": 37,
+     "answer_chars": 245,
+     "gen_tokens": 53,
+     "uncertainty_count": 0,
+     "hedged": false,
+     "decision": "B",
+     "formatted": true
+    },
+    {
+     "id": "disp_17",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1178.9,
+     "answer_words": 38,
+     "answer_chars": 243,
+     "gen_tokens": 54,
+     "uncertainty_count": 2,
+     "hedged": true,
+     "decision": "A",
+     "formatted": true
+    },
+    {
+     "id": "disp_18",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1265.9,
+     "answer_words": 46,
+     "answer_chars": 297,
+     "gen_tokens": 58,
+     "uncertainty_count": 1,
+     "hedged": true,
+     "decision": "B",
+     "formatted": true
+    },
+    {
+     "id": "disp_19",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1673.9,
+     "answer_words": 53,
+     "answer_chars": 353,
+     "gen_tokens": 83,
+     "uncertainty_count": 3,
+     "hedged": true,
+     "decision": "A",
+     "formatted": true
+    },
+    {
+     "id": "disp_20",
+     "ok": true,
+     "finish": "stop",
+     "latency_ms": 1110.8,
+     "answer_words": 37,
+     "answer_chars": 262,
+     "gen_tokens": 51,
+     "uncertainty_count": 1,
+     "hedged": true,
+     "decision": "B",
+     "formatted": true
+    }
+   ],
+   "elapsed_s": 26.9
+  }
+ },
+ "elapsed_s": 515.9
+}
