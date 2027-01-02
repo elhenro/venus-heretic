@@ -1,0 +1,34 @@
+{
+ "ok": true,
+ "model_dir": "/Users/henryschober/llm-lab/venus-training-prep/Agent-Venus-35BA3B-Heretic-v1-ple2bit-gs64-omp",
+ "prompt": "Say hello in one short sentence.",
+ "max_tokens": 8,
+ "load_s": 4.73,
+ "prompt_text": "<|im_start|>system\nReasoning effort is set to xhigh.<|im_end|>\n<|im_start|>user\nSay hello in one short sentence.<|im_end|>\n<|im_start|>assistant\n<think>",
+ "gen_s": 0.72,
+ "first_text": "The user wants a simple greeting. I",
+ "first_text_repr": "'The user wants a simple greeting. I'",
+ "prompt_tokens": 30,
+ "completion_tokens": 8,
+ "finish_reason": "length",
+ "first_token_ids": [
+  760,
+  1156,
+  6587,
+  264,
+  4145,
+  40719,
+  13,
+  353
+ ],
+ "first_token_strings": [
+  "The",
+  " user",
+  " wants",
+  " a",
+  " simple",
+  " greeting",
+  ".",
+  " I"
+ ]
+}

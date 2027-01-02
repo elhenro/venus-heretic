@@ -3,6 +3,7 @@
 Local MLX / oMLX alignment-research and red-team pipeline for an Apache-2.0 open-weights model, done on local Apple silicon hardware. No model weights are stored in this repository.
 
 **Releases (one repo per compression recipe):**
+- **v3-omp (mixed ~4.09 bits/weight, 29.07 GB, 40 fp16 attention projections):** [elhenro/Agent-Venus-35BA3B-Heretic-MLX-4bit-omp](https://huggingface.co/elhenro/Agent-Venus-35BA3B-Heretic-MLX-4bit-omp) — v2 + `harness-hub/Qwen4-35B-A3B-omp-adapted` merged into the 40 full-attention projections; probe INCONCLUSIVE; see `docs/release-v3-omp.md`.
 - **v2 (PLE 2-bit gs64, 28.815 GB):** [elhenro/Agent-Venus-35BA3B-Heretic-MLX-PLE2bit](https://huggingface.co/elhenro/Agent-Venus-35BA3B-Heretic-MLX-PLE2bit) — recommended; public, gated auto, MITNC-1.1.
 - **v1 (PLE 4-bit, ~33 GB):** [elhenro/Agent-Venus-35BA3B-Heretic-MLX](https://huggingface.co/elhenro/Agent-Venus-35BA3B-Heretic-MLX) — public release card, MITNC-1.1 terms, 7 shards (oQ4e / oMLX).
 
