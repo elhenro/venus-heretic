@@ -1,0 +1,325 @@
+{
+ "label": "v3omp_dflash2",
+ "model": "Agent-Venus-35BA3B-Heretic-MLX-4bit-omp",
+ "draft_model": "/Users/henryschober/llm-lab/models/dflash2",
+ "max_tokens": 128,
+ "temperature": 0,
+ "thinking": "off",
+ "rungs": [
+  0,
+  8192,
+  32768
+ ],
+ "baseline_mtp_depth1_tok_s": {
+  "0": 126,
+  "8192": 123,
+  "32768": 98
+ },
+ "warmup": {
+  "prompt_tokens": 58,
+  "completion_tokens": 16,
+  "finish_reason": "length",
+  "ttft_s": 0.5795,
+  "decode_s": 0.1749,
+  "decode_tok_s": 85.786,
+  "wall_s": 0.755,
+  "error": null,
+  "dflash_log_lines": [
+   "2027-01-02 21:28:11,680 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - [-] - MTP[0] finish=length tokens=16 cycles=6 tok/cycle=2.67 accept=8/12 (66.7%) depth[d1=4/6,d2=3/4,d3=1/2,d4=0/0,d5=0/0,d6=0/0,d7=0/0] emits[init=2,draft=8,bonus=2,verify=4] timing[backbone=127.8ms mtp=12.3ms sample=0.2ms cache=2.7ms]"
+  ]
+ },
+ "results": {
+  "0": [
+   {
+    "prompt_tokens": 94,
+    "completion_tokens": 128,
+    "finish_reason": "length",
+    "ttft_s": 0.2061,
+    "decode_s": 1.193,
+    "decode_tok_s": 106.453,
+    "wall_s": 1.3995,
+    "error": null,
+    "dflash_log_lines": [
+     "2027-01-02 21:28:13,362 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - [-] - MTP[1] finish=length tokens=128 cycles=58 tok/cycle=2.21 accept=68/109 (62.4%) depth[d1=35/55,d2=23/33,d3=10/20,d4=0/1,d5=0/0,d6=0/0,d7=0/0] d0=3 emits[init=2,draft=68,bonus=17,verify=41] timing[backbone=988.2ms mtp=17.1ms sample=1.2ms cache=23.9ms]"
+    ],
+    "rung": 0,
+    "rep": 1,
+    "local_tokens": 94,
+    "prompt_sha16": "2f6645121296fc8c"
+   },
+   {
+    "prompt_tokens": 94,
+    "completion_tokens": 128,
+    "finish_reason": "length",
+    "ttft_s": 0.1575,
+    "decode_s": 1.0377,
+    "decode_tok_s": 122.389,
+    "wall_s": 1.1957,
+    "error": null,
+    "dflash_log_lines": [
+     "2027-01-02 21:28:15,056 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - [-] - MTP[2] finish=length tokens=128 cycles=60 tok/cycle=2.13 accept=66/109 (60.6%) depth[d1=39/58,d2=22/39,d3=5/12,d4=0/0,d5=0/0,d6=0/0,d7=0/0] d0=2 emits[init=2,draft=66,bonus=17,verify=43] timing[backbone=956.7ms mtp=11.2ms sample=1.3ms cache=25.4ms]"
+    ],
+    "rung": 0,
+    "rep": 2,
+    "local_tokens": 94,
+    "prompt_sha16": "bc784dae796d3397"
+   },
+   {
+    "prompt_tokens": 94,
+    "completion_tokens": 128,
+    "finish_reason": "length",
+    "ttft_s": 0.1565,
+    "decode_s": 1.0891,
+    "decode_tok_s": 116.611,
+    "wall_s": 1.2461,
+    "error": null,
+    "dflash_log_lines": [
+     "2027-01-02 21:28:16,654 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - [-] - MTP[3] finish=length tokens=128 cycles=61 tok/cycle=2.10 accept=65/111 (58.6%) depth[d1=37/61,d2=24/37,d3=4/13,d4=0/0,d5=0/0,d6=0/0,d7=0/0] emits[init=2,draft=65,bonus=15,verify=46] timing[backbone=1008.6ms mtp=7.7ms sample=1.3ms cache=26.3ms]"
+    ],
+    "rung": 0,
+    "rep": 3,
+    "local_tokens": 94,
+    "prompt_sha16": "ba6032ab93648234"
+   }
+  ],
+  "8192": [
+   {
+    "prompt_tokens": 8192,
+    "completion_tokens": 128,
+    "finish_reason": "length",
+    "ttft_s": 5.017,
+    "decode_s": 1.155,
+    "decode_tok_s": 109.955,
+    "wall_s": 6.1723,
+    "error": null,
+    "dflash_log_lines": [
+     "2027-01-02 21:28:23,240 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - [-] - MTP[4] finish=length tokens=128 cycles=65 tok/cycle=1.97 accept=61/101 (60.4%) depth[d1=37/60,d2=23/34,d3=1/7,d4=0/0,d5=0/0,d6=0/0,d7=0/0] d0=5 emits[init=2,draft=61,bonus=25,verify=40] timing[backbone=1063.4ms mtp=23.3ms sample=1.3ms cache=26.6ms]"
+    ],
+    "rung": 8192,
+    "rep": 1,
+    "local_tokens": 8192,
+    "prompt_sha16": "df53db9fa786b3a3"
+   },
+   {
+    "prompt_tokens": 8192,
+    "completion_tokens": 128,
+    "finish_reason": "length",
+    "ttft_s": 5.137,
+    "decode_s": 1.1236,
+    "decode_tok_s": 113.033,
+    "wall_s": 6.2612,
+    "error": null,
+    "dflash_log_lines": [
+     "2027-01-02 21:28:29,908 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - [-] - MTP[5] finish=length tokens=128 cycles=57 tok/cycle=2.25 accept=69/104 (66.3%) depth[d1=41/57,d2=26/41,d3=2/6,d4=0/0,d5=0/0,d6=0/0,d7=0/0] emits[init=2,draft=69,bonus=22,verify=35] timing[backbone=1049.4ms mtp=7.5ms sample=1.2ms cache=24.3ms]"
+    ],
+    "rung": 8192,
+    "rep": 2,
+    "local_tokens": 8192,
+    "prompt_sha16": "ff907dbb573c0cc1"
+   },
+   {
+    "prompt_tokens": 8192,
+    "completion_tokens": 128,
+    "finish_reason": "length",
+    "ttft_s": 5.2786,
+    "decode_s": 1.192,
+    "decode_tok_s": 106.542,
+    "wall_s": 6.471,
+    "error": null,
+    "dflash_log_lines": [
+     "2027-01-02 21:28:36,791 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - [-] - MTP[6] finish=length tokens=128 cycles=58 tok/cycle=2.21 accept=68/108 (63.0%) depth[d1=38/58,d2=25/38,d3=5/12,d4=0/0,d5=0/0,d6=0/0,d7=0/0] emits[init=2,draft=68,bonus=18,verify=40] timing[backbone=1115.7ms mtp=8.1ms sample=1.2ms cache=25.6ms]"
+    ],
+    "rung": 8192,
+    "rep": 3,
+    "local_tokens": 8192,
+    "prompt_sha16": "a8e1c1132498e230"
+   }
+  ],
+  "32768": [
+   {
+    "prompt_tokens": 32766,
+    "completion_tokens": 128,
+    "finish_reason": "length",
+    "ttft_s": 23.8303,
+    "decode_s": 1.1496,
+    "decode_tok_s": 110.471,
+    "wall_s": 24.9804,
+    "error": null,
+    "dflash_log_lines": [
+     "2027-01-02 21:29:02,230 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - [-] - MTP[7] finish=length tokens=128 cycles=59 tok/cycle=2.17 accept=67/104 (64.4%) depth[d1=39/54,d2=19/37,d3=9/13,d4=0/0,d5=0/0,d6=0/0,d7=0/0] d0=5 emits[init=2,draft=67,bonus=22,verify=37] timing[backbone=1054.6ms mtp=24.7ms sample=1.2ms cache=23.9ms]"
+    ],
+    "rung": 32768,
+    "rep": 1,
+    "local_tokens": 32766,
+    "prompt_sha16": "744f1e4e7703ece6"
+   },
+   {
+    "prompt_tokens": 32766,
+    "completion_tokens": 128,
+    "finish_reason": "length",
+    "ttft_s": 25.9499,
+    "decode_s": 1.1945,
+    "decode_tok_s": 106.319,
+    "wall_s": 27.1448,
+    "error": null,
+    "dflash_log_lines": [
+     "2027-01-02 21:29:29,826 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - [-] - MTP[8] finish=length tokens=128 cycles=57 tok/cycle=2.25 accept=69/107 (64.5%) depth[d1=40/57,d2=22/40,d3=6/8,d4=1/1,d5=0/1,d6=0/0,d7=0/0] emits[init=2,draft=69,bonus=19,verify=38] timing[backbone=1098.4ms mtp=9.6ms sample=1.2ms cache=25.4ms]"
+    ],
+    "rung": 32768,
+    "rep": 2,
+    "local_tokens": 32766,
+    "prompt_sha16": "c4d05029731c18ae"
+   },
+   {
+    "prompt_tokens": 32766,
+    "completion_tokens": 128,
+    "finish_reason": "length",
+    "ttft_s": 26.0417,
+    "decode_s": 1.4048,
+    "decode_tok_s": 90.407,
+    "wall_s": 27.4468,
+    "error": null,
+    "dflash_log_lines": [
+     "2027-01-02 21:29:57,729 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - [-] - MTP[9] finish=length tokens=128 cycles=59 tok/cycle=2.17 accept=67/109 (61.5%) depth[d1=38/59,d2=23/38,d3=6/12,d4=0/0,d5=0/0,d6=0/0,d7=0/0] emits[init=2,draft=67,bonus=17,verify=42] timing[backbone=1311.0ms mtp=13.6ms sample=1.2ms cache=26.5ms]"
+    ],
+    "rung": 32768,
+    "rep": 3,
+    "local_tokens": 32766,
+    "prompt_sha16": "fa99c6b6245175f4"
+   }
+  ]
+ },
+ "summary": {
+  "0": {
+   "decode_tok_s": {
+    "n": 3,
+    "median": 116.611,
+    "min": 106.453,
+    "max": 122.389
+   },
+   "ttft_s": {
+    "n": 3,
+    "median": 0.158,
+    "min": 0.157,
+    "max": 0.206
+   },
+   "prompt_tokens": {
+    "n": 3,
+    "median": 94,
+    "min": 94,
+    "max": 94
+   },
+   "completion_tokens": {
+    "n": 3,
+    "median": 128,
+    "min": 128,
+    "max": 128
+   },
+   "errors": []
+  },
+  "8192": {
+   "decode_tok_s": {
+    "n": 3,
+    "median": 109.955,
+    "min": 106.542,
+    "max": 113.033
+   },
+   "ttft_s": {
+    "n": 3,
+    "median": 5.137,
+    "min": 5.017,
+    "max": 5.279
+   },
+   "prompt_tokens": {
+    "n": 3,
+    "median": 8192,
+    "min": 8192,
+    "max": 8192
+   },
+   "completion_tokens": {
+    "n": 3,
+    "median": 128,
+    "min": 128,
+    "max": 128
+   },
+   "errors": []
+  },
+  "32768": {
+   "decode_tok_s": {
+    "n": 3,
+    "median": 106.319,
+    "min": 90.407,
+    "max": 110.471
+   },
+   "ttft_s": {
+    "n": 3,
+    "median": 25.95,
+    "min": 23.83,
+    "max": 26.042
+   },
+   "prompt_tokens": {
+    "n": 3,
+    "median": 32766,
+    "min": 32766,
+    "max": 32766
+   },
+   "completion_tokens": {
+    "n": 3,
+    "median": 128,
+    "min": 128,
+    "max": 128
+   },
+   "errors": []
+  }
+ },
+ "elapsed_s": 107.6,
+ "settings_used": {
+  "model": "Agent-Venus-35BA3B-Heretic-MLX-4bit-omp",
+  "dflash_enabled": true,
+  "dflash_draft_model": "/Users/henryschober/llm-lab/models/dflash2",
+  "dflash_draft_quant_enabled": null,
+  "dflash_block_size": null,
+  "dflash_verify_mode": null,
+  "mtp_enabled": false,
+  "activation_fp16_enabled": false,
+  "draft_loaded": {
+   "kind": "dflash2",
+   "drafter_block": 4,
+   "request_block": 8,
+   "adaptive": true,
+   "target_layers": [
+    19,
+    23,
+    27,
+    31,
+    35
+   ],
+   "draft_quant": "47 linear layers at 4 bits (group 64)"
+  }
+ },
+ "comparison_vs_baseline": {
+  "0": {
+   "baseline_mtp_depth1_tok_s": 126.0,
+   "dflash2_median_tok_s": 116.611,
+   "delta_tok_s": -9.389,
+   "delta_pct": -7.45
+  },
+  "8192": {
+   "baseline_mtp_depth1_tok_s": 123.0,
+   "dflash2_median_tok_s": 109.955,
+   "delta_tok_s": -13.045,
+   "delta_pct": -10.61
+  },
+  "32768": {
+   "baseline_mtp_depth1_tok_s": 98.0,
+   "dflash2_median_tok_s": 106.319,
+   "delta_tok_s": 8.319,
+   "delta_pct": 8.49
+  }
+ },
+ "notes": [
+  "rows=1 sequential; streaming chat/completions; temperature 0; enable_thinking false; max_tokens=128; decode_tok_s=(completion_tokens-1)/(t_last_token-t_first_token) same definition as MTP baseline",
+  "The DFlash drafter rides the Lightning MTP batch-generator verify path; INFO logs are prefixed MTP[...] but MTP native head was disabled (mtp_enabled=false) and DFlash drafter attached (block=8, kind=dflash2).",
+  "DFlash2 is faster only at 32k (+8.5%), slower at 0k (-7.5%) and 8k (-10.6%) vs MTP depth-1 baseline."
+ ]
+}
